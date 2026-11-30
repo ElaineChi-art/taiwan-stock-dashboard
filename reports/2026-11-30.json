@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 96.9000015258789,
+    "predicted": 92.95352935791016,
+    "pct_change": -4.072726631397186,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、2330 台積電、00406A 主動中信台灣收益、00919 群益台灣精選高息、00631L 元大台灣50正2 (1130)｜豐雲學堂2026 年 11 月 - 永豐金證券",
+          "score": 0
+        },
+        {
+          "title": "00632R 是什麼？元大台灣50反1近4,000萬元違約交割、績效與風險 - 口袋證券",
+          "score": 0
+        },
+        {
+          "title": "0050 元大台灣50 - 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
+          "score": 0
+        },
+        {
+          "title": "台股 ETF 瞄準90天期 - 經濟日報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2280.0,
+    "predicted": 2191.28466796875,
+    "pct_change": -3.891023334703948,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "AI多元應用需求驅動獲利爆發 台積電年營收三年內衝9.9兆 - UDN",
+          "score": 1
+        },
+        {
+          "title": "台積電尾盤爆3萬多張買單！漲100元史上第4大 - Yahoo股市",
+          "score": 1
+        },
+        {
+          "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "HBM大廠開始向台積電「交租」！AI記憶體戰場悄悄變天 - 自由時報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 227.5,
+    "predicted": 216.429443359375,
+    "pct_change": -4.866178743131868,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "2317 鴻海 - 馬斯克合成AI 巨獸SpaceX 合併特斯拉快了鴻海、緯創等利多- 股市爆料同學會 - CMoney",
+          "score": 1
+        },
+        {
+          "title": "輝達GTC今登場！AI資料中心裝進貨櫃 東元證實攜鴻海打入供應鏈、聯手搶大單 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "鴻海擴大越南布局 砸25.68億元取得土地使用權 - 自由時報",
+          "score": 0
+        },
+        {
+          "title": "緯穎、鴻海 四檔熱呼呼 - UDN",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3995.0,
+    "predicted": 3868.32275390625,
+    "pct_change": -3.1708947708072586,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "聯發科（2454）做什麼？股價盤中站回4,000元？Q3財報優於預期，AI ASIC成長動能完整解析｜豐雲學堂2026 年 11 月 - 永豐金證券",
+          "score": 1
+        },
+        {
+          "title": "2454 聯發科 - 《強勢美股特報》OKTA,APH,AVGO等3檔 - 股市爆料同學會 - CMoney",
+          "score": 0
+        },
+        {
+          "title": "台股收漲1811點「史上第4大」！站穩4萬1大關 市值一天增一家聯發科 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "彭博：聯發科尋求450億元貸款 全力搶進客製化AI晶片市場 - 自由財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 152.5500030517578,
+    "predicted": 151.5191650390625,
+    "pct_change": -0.6757377856921873,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
+          "score": 0
+        },
+        {
+          "title": "Wanted: Nvidia compliance officer willing to stand up to the boss - Reuters",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 413.7300109863281,
+    "predicted": 394.8662414550781,
+    "pct_change": -4.559439496854233,
+    "news": {
+      "count": 12,
+      "score": 0.25,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "A potential SpaceX merger makes Tesla a buy, says CLSA - CNBC",
+          "score": 1
+        },
+        {
+          "title": "Tesla stock rises, SpaceX shares slip as merger talks advance - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Tesla jumps on report of closer SpaceX tie-up, but deal risks remain - Los Angeles Times",
+          "score": 1
+        },
+        {
+          "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire - WSJ",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 427.7799987792969,
+    "predicted": 446.1748962402344,
+    "pct_change": 4.30008357413361,
+    "news": {
+      "count": 12,
+      "score": 0.417,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "AMD Stock Is Down 35% Since October but Still Up 98% This Year. Buy or Wait? - 24/7 Wall St.",
+          "score": 1
+        },
+        {
+          "title": "AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030? - The Globe and Mail",
+          "score": 1
+        },
+        {
+          "title": "Why Sandisk, Micron and AMD Stocks Surge Premarket Monday — and What Wall Street Sees Next - TipRanks",
+          "score": 1
+        },
+        {
+          "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 58865.23828125,
+    "predicted": 60761.18359375,
+    "pct_change": 3.2208233039700516,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "比特幣逼近6萬美元逆勢漲 加密貨幣總市值卻挫近3% - Yahoo股市",
+          "score": 1
+        },
+        {
+          "title": "比特幣連八週收黑，寫下2022年以來最長跌勢 - BigGo 財經",
+          "score": 0
+        },
+        {
+          "title": "Bitcoin Finds Falls to New 2026 Low, Poised to End Month Down 25% -- 2nd Update - 富途牛牛",
+          "score": 0
+        },
+        {
+          "title": "比特幣、以太幣ETF贖回創紀錄，貝萊德將4億美元資產轉入Coinbase - BigGo 財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1643.6500244140625,
+    "predicted": 1675.0693359375,
+    "pct_change": 1.9115572692938712,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "以太幣價格預測：BitMine 面臨 100 億美元虧損，ETH ETF 資金流出逾 30 億美元 - www.tmgm.com",
+          "score": -1
+        },
+        {
+          "title": "比特幣、以太幣ETF贖回創紀錄，貝萊德將4億美元資產轉入Coinbase - BigGo 財經",
+          "score": 0
+        },
+        {
+          "title": "BitMine再買7,640枚以太幣，逼近5%供應目標；董事長示警AI恐破解加密技術 - BigGo 財經",
+          "score": 0
+        },
+        {
+          "title": "Bitmine Immersion Technologies (BMNR) 宣佈以太幣(ETH) 持倉量達609 萬枚，加密貨幣以及現金與有價證券總持倉價值達109 億美元| 全球企業動態| 商情 - 經濟日報",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
