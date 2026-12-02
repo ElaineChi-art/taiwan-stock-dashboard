@@ -1,0 +1,273 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 97.30000305175781,
+    "predicted": 95.26191711425781,
+    "pct_change": -2.094641185587486,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "中信台灣收益年化配息率達23.59%，總規模突破1850億元-財經焦點情報站 - CMoney投資網誌",
+          "score": 1
+        },
+        {
+          "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、00406A 主動中信台灣收益、2330 台積電、00631L 元大台灣50正2 (1201)｜豐雲學堂2026 年 11 月 - 永豐金證券",
+          "score": 0
+        },
+        {
+          "title": "0050 元大台灣50 - 抄底的部分先出一趟，再往上應該要震盪了，吃最舒服這段就好- 股市爆料同學會 - CMoney",
+          "score": 0
+        },
+        {
+          "title": "台股上沖下洗1603點！　ETF成交10強僅「0050反1」見紅 - ETtoday財經雲",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2310.0,
+    "predicted": 2223.559814453125,
+    "pct_change": -3.741999374323593,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "台積電下一戰是「記憶體牆」！光靠先進製程已不夠，專家解析AI如何改寫晶圓代工模式 - 數位時代",
+          "score": 0
+        },
+        {
+          "title": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進 - 自由財經",
+          "score": 0
+        },
+        {
+          "title": "台積電稱霸全球跟政府無關？紐時揭台灣半導體成功秘辛：扶植而不干預 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "台股高低震盪1771點 收跌288點 台積電漲30元 - Yahoo新聞",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 224.0,
+    "predicted": 223.44174194335938,
+    "pct_change": -0.24922234671456472,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "鴻海EV事業面臨考驗 關潤表態不放棄進軍日本乘用車 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD - TechNews 科技新報",
+          "score": 0
+        },
+        {
+          "title": "鴻海純電越野MPV海外註冊專利！Foxconn Model A+鎖定右駕市場 - 地球黃金線",
+          "score": 0
+        },
+        {
+          "title": "鴻海擴大越南布局 擬斥25.7億元取得北寧土地使用權 - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3925.0,
+    "predicted": 4036.171630859375,
+    "pct_change": 2.832398238455414,
+    "news": {
+      "count": 0,
+      "score": 0.0,
+      "label": "無資料",
+      "samples": []
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 156.6699981689453,
+    "predicted": 152.3636474609375,
+    "pct_change": -2.7486760441294273,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose - The New York Times",
+          "score": -1
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang faces lawmakers - CNN",
+          "score": 0
+        },
+        {
+          "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out - CNBC",
+          "score": 0
+        },
+        {
+          "title": "White House says Lutnick to testify about Nvidia exports before Senate committee - Reuters",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 424.4599914550781,
+    "predicted": 406.42840576171875,
+    "pct_change": -4.248123746962784,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Tesla teased a suction-powered Roadster, but British startup McMurtry is already building the real thing - The Verge",
+          "score": 0
+        },
+        {
+          "title": "What Was the Cybertruck? - The New York Times",
+          "score": 0
+        },
+        {
+          "title": "Tesla new car sales in Italy up 43% year-on-year in November - Reuters",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 463.70001220703125,
+    "predicted": 449.5172119140625,
+    "pct_change": -3.0586154668109997,
+    "news": {
+      "count": 12,
+      "score": 0.5,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "AMD stock climbs on Waymo self-driving deal - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+          "score": 1
+        },
+        {
+          "title": "AMD Stock Surges as Waymo Picks Its Chips to Power Robotaxi Expansion - TipRanks",
+          "score": 1
+        },
+        {
+          "title": "AMD Stock Is Positioned for a Major Rally in 2027 - Yahoo Finance",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 59798.171875,
+    "predicted": 60532.6484375,
+    "pct_change": 1.2282592251069548,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "AI 破解後量子加密基礎？Claude 協助發現晶格密碼學重大突破，比特幣與以太幣不受影響 - INSIDE",
+          "score": 0
+        },
+        {
+          "title": "如果AI攻破比特幣的SHA-256怎麼辦？中本聰早有預案 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "比特幣重返6萬美元上方 「AI破解加密」證實為謠言 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "貝萊德相關錢包轉出5.35億美元比特幣與以太幣，比特幣反彈2.6% - BigGo 財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1665.969970703125,
+    "predicted": 1682.953125,
+    "pct_change": 1.019415391365502,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "比特幣跌破6萬鎂、以太坊回1650！美股AI反彈漲，恐慌指數「持平12」極度恐懼 - 動區動趨",
+          "score": 1
+        },
+        {
+          "title": "麗盈聊幣：12.1比特幣（BTC）和以太坊（ETH）最新行情分析 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "AI 破解後量子加密基礎？Claude 協助發現晶格密碼學重大突破，比特幣與以太幣不受影響 - INSIDE",
+          "score": 0
+        },
+        {
+          "title": "美國加密貨幣現貨ETF 11月失血近79 億美元創紀錄- 財經新聞 - PChome Online新聞",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
