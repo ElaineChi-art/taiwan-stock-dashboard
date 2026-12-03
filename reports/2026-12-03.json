@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 99.19999694824219,
+    "predicted": 95.81684112548828,
+    "pct_change": -3.4104394423712283,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "0050快摸回100元！周冠男曝「6年前歷史價」喊下跌就是買 網點頭：長期耍廢就能贏 - Yahoo股市",
+          "score": -1
+        },
+        {
+          "title": "00631L 元大台灣50正2 - 賺價差- 股市爆料同學會 - CMoney",
+          "score": 1
+        },
+        {
+          "title": "009816、0050今年成績差一截 阮慕驊分析曝3原因 - 鏡週刊Mirror Media",
+          "score": 0
+        },
+        {
+          "title": "台股上沖下洗1603點！　ETF成交10強僅「0050反1」見紅 - ETtoday財經雲",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2315.0,
+    "predicted": 2224.314453125,
+    "pct_change": -3.9173022408207343,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "2度偷走同事79元優酪乳 台積電員工判罰萬元 - Yahoo新聞",
+          "score": 0
+        },
+        {
+          "title": "訂單多到接不完！「這大廠」吃到台積電擴廠紅利 明年EPS衝117元 - 三立新聞",
+          "score": 0
+        },
+        {
+          "title": "台積電在內！外媒揭AI IPO最大贏家 「這3檔」才是真正吸金王 - 自由財經",
+          "score": 0
+        },
+        {
+          "title": "台積電跌15元至2295　台股翻紅漲21點後震盪 - ETtoday財經雲",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 228.0,
+    "predicted": 226.04629516601562,
+    "pct_change": -0.8568880850808662,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "【即時新聞】鴻海獲外資點名看好受惠太空運算平台，盤中股價翻紅漲近1%！ - CMoney投資網誌",
+          "score": 1
+        },
+        {
+          "title": "鴻海深化美國研發布局 攜手伊利諾大學簽署MoU - 自由時報",
+          "score": 0
+        },
+        {
+          "title": "鴻海證實資訊系統遭到攻擊，駭客先前聲稱竊得55 GB敏感資料、索討1,500萬美元贖金 - iThome",
+          "score": 0
+        },
+        {
+          "title": "鴻海成輝達DSX POD首家製造商 劉揚偉：已做好規模化量產準備 - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3995.0,
+    "predicted": 4040.0625,
+    "pct_change": 1.1279724655819774,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "200G矽光子大突破聯發科攜Ayar Labs在台積完成設計定案- 上市櫃 - 旺得富理財網",
+          "score": 1
+        },
+        {
+          "title": "TOYOTA傳暫緩採用！聯發科攜手電裝3奈米車用晶片遇阻，為何豐田可能不買單？ - 數位時代",
+          "score": 0
+        },
+        {
+          "title": "Ayar Labs與聯發科於台積電COUPE平台完成多款光學引擎設計定案 - 經濟日報",
+          "score": 0
+        },
+        {
+          "title": "台股收復4萬2！台積電翻紅收2315元、台達電鎖漲停 聯發科叩關4000元 - Yahoo股市",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 151.72000122070312,
+    "predicted": 151.18113708496094,
+    "pct_change": -0.3551701367035424,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks - CNBC",
+          "score": 0
+        },
+        {
+          "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China - Yahoo Finance",
+          "score": 0
+        },
+        {
+          "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters",
+          "score": 0
+        },
+        {
+          "title": "Nvidia Scandal Prompts Focus on How Best to Counter China on A.I. - The New York Times",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 424.5899963378906,
+    "predicted": 416.6315002441406,
+    "pct_change": -1.8743955727625277,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet? - The Motley Fool",
+          "score": 1
+        },
+        {
+          "title": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports - Reuters",
+          "score": 0
+        },
+        {
+          "title": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap - The Information",
+          "score": 0
+        },
+        {
+          "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium - Yahoo Finance",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 457.75,
+    "predicted": 427.0929870605469,
+    "pct_change": -6.697326693490579,
+    "news": {
+      "count": 12,
+      "score": 0.333,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "AMD Stock Is Positioned for a Major Rally in 2027 - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year. - The Motley Fool",
+          "score": 1
+        },
+        {
+          "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Falls 1.3% - Here's Why - MarketBeat",
+          "score": -1
+        },
+        {
+          "title": "AMD stock climbs on Waymo self-driving deal - Yahoo Finance",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 52783.9296875,
+    "predicted": 59290.51953125,
+    "pct_change": 12.326838646291344,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "AI密碼學突破引發「比特幣末日」擔憂 - 华尔街日报中文网",
+          "score": 1
+        },
+        {
+          "title": "中東機構看好穩定幣跨國支付 無懼比特幣回檔加速布局 - 蕃新聞",
+          "score": 1
+        },
+        {
+          "title": "幣圈信仰動搖！比特幣一度跌破5.3萬美元 專家揭做法：把責任甩給大機構 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "某早期比特幣礦工地址在近17年後轉出50枚BTC - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1517.8599853515625,
+    "predicted": 1629.5911865234375,
+    "pct_change": 7.361100644997644,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "比特幣續探 5.88萬鎂、以太坊徘徊 1,637，恐懼指數 13 回升、美股走勢分歧 - 動區動趨",
+          "score": 1
+        },
+        {
+          "title": "快訊｜btc跌破5.7萬美元 比特幣單日重挫逾4%、以太幣同步失守1,600 - 蕃新聞",
+          "score": -1
+        },
+        {
+          "title": "鉅亨買幣速報 - 比特幣(BTC)24小時成交量超過22.36億美元，BETA(BETA)24小時漲幅達64% - TradingView",
+          "score": 0
+        },
+        {
+          "title": "今日加密貨幣：比特幣、以太幣及 XRP 延續跌勢 - www.tmgm.com",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
