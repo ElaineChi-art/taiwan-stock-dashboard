@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 99.19999694824219,
+    "predicted": 96.14766693115234,
+    "pct_change": -3.07694567640199,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、2308 台達電、2330 台積電、3037 欣興(1203)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "score": 0
+        },
+        {
+          "title": "台灣50指數成分股新增台塑！高股息指數成分股5進5出 聯發科被刪除 - 自由財經",
+          "score": 0
+        },
+        {
+          "title": "台股吹起反攻號角！0050股東人數衝上412萬人，ETF規模與人數變化統計- 基金 - 旺得富理財網",
+          "score": 0
+        },
+        {
+          "title": "00631L 元大台灣50正2 - 24小時的賭場吸金機- 股市爆料同學會 - CMoney",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2315.0,
+    "predicted": 2265.50146484375,
+    "pct_change": -2.1381656654967602,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "台積電失寵？外資狂撤「持股創21年低點」 外媒揭真實原因- 證券 - 工商時報",
+          "score": 0
+        },
+        {
+          "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "川普參與台積電亞利桑那新廠動土典禮 傳黃仁勳將缺席 - 自由時報",
+          "score": 0
+        },
+        {
+          "title": "川普盛讚魏哲家「大人物」 台積電2650億美元布局曝最新進度 - Yahoo新聞",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 228.0,
+    "predicted": 223.2368927001953,
+    "pct_change": -2.0890821490371434,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Google、華碩、鴻海都來申請！台灣主權AI語料庫突破65億Tokens - Newtalk新聞",
+          "score": 1
+        },
+        {
+          "title": "鴻海傳遭駭客勒索近5億元「重訊回應了」！今股價暫陷平盤整理 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "鴻海在尋求「1+1＞2」的代工帝國 - 日經中文網",
+          "score": 0
+        },
+        {
+          "title": "鴻海強化AI產能配置 砸逾4億元租賃鈺德廠房 - 自由時報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3995.0,
+    "predicted": 4019.9384765625,
+    "pct_change": 0.624242216833542,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "聯發科（2454）做什麼？傳洽談450億聯貸案，股價能否站穩4,000元？AI ASIC成長動能完整解析｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "score": 1
+        },
+        {
+          "title": "近600萬股民注意！0050、0056換股 聯發科、京元電遭踢 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "聯發科 ASIC 戰力大進化 結盟美國「光進銅退」獨角獸搶光通訊商機 - 經濟日報",
+          "score": 0
+        },
+        {
+          "title": "日經：豐田暫緩採用，聯發科與電裝合作 3 奈米車用晶片恐難量產 - TechNews 科技新報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 138.25999450683594,
+    "predicted": 150.71949768066406,
+    "pct_change": 9.011647380914727,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Jensen Huang Loses More Than $11 Billion As Nvidia Shares Fall Over SEC Reported Filing Delay - Forbes",
+          "score": -1
+        },
+        {
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO - The New York Times",
+          "score": 0
+        },
+        {
+          "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong? - CNBC",
+          "score": 0
+        },
+        {
+          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - AP News",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 411.125,
+    "predicted": 417.8629150390625,
+    "pct_change": 1.6388969386591667,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’ - CNBC",
+          "score": -1
+        },
+        {
+          "title": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough - Reuters",
+          "score": 1
+        },
+        {
+          "title": "Elon Musk says MKBHD should shave his head as Tesla prepares to sell a 'few' Cybercabs - Business Insider",
+          "score": 0
+        },
+        {
+          "title": "My first Tesla Cybercab ride was nearly flawless — even when an accident blocked the road - Yahoo Finance",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 448.1499938964844,
+    "predicted": 467.99664306640625,
+    "pct_change": 4.428572897516571,
+    "news": {
+      "count": 12,
+      "score": -0.25,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Yahoo Finance",
+          "score": -1
+        },
+        {
+          "title": "AMD Stock Drops 9% as OpenAI Revenue Falls 20% Short of Internal Target - FinanceFeeds",
+          "score": -1
+        },
+        {
+          "title": "AMD Jumps 8% on Waymo Deal. Its Robotaxi Chips Live in a $1.1 Billion Segment - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street - TradingView",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 50377.0703125,
+    "predicted": 57158.8515625,
+    "pct_change": 13.462039788997506,
+    "news": {
+      "count": 12,
+      "score": -0.25,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "美股收盤走勢分歧比特幣重挫近14%跌回兩年前價位| 證券 - 中央社 CNA",
+          "score": -1
+        },
+        {
+          "title": "比特幣暴跌15%、失守5.2萬美元　創2年來新低點 - ETtoday財經雲",
+          "score": -1
+        },
+        {
+          "title": "美科技巨頭示警加密演算法風險 比特幣單日重挫逾14% - Yahoo股市",
+          "score": -1
+        },
+        {
+          "title": "〈美股盤後〉比特幣暴跌 資安股狂飆 費半大漲3.9%重返萬點 道瓊終結七連紅 - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1549.97998046875,
+    "predicted": 1660.0335693359375,
+    "pct_change": 7.100323246362494,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "昨日美國比特幣現貨ETF淨流出7.156億美元，以太坊ETF淨流出1.553億美元 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "贝莱德称，L2费用分成或可改善以太币价值累积 - TradingView",
+          "score": 0
+        },
+        {
+          "title": "量子警報狂響，比特幣、以太坊、Solana 齊推抗量子路線圖 - 動區動趨",
+          "score": 0
+        },
+        {
+          "title": "量子恐慌別慌！Vitalik 揭以太坊抗量子升級方案：多數用戶未來只需更換錢包 - 區塊客",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
