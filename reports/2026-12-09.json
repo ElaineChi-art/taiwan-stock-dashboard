@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 91.30000305175781,
+    "predicted": 95.40125274658203,
+    "pct_change": 4.492058661267763,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "0050 元大台灣50 - 從「台股虧損最慘的三檔ETF」，看懂原型ETF最好- 股市爆料同學會 - CMoney",
+          "score": -1
+        },
+        {
+          "title": "別把0050想得太溫柔！家長存股3年半賺一桶金他開槓桿買高點跌破百元慘虧| 存股族愛ETF | 股市 - UDN",
+          "score": 1
+        },
+        {
+          "title": "0053 完成 1 拆 8 轉型不配息！成立來狂賺 1057% 超車 0050 - TechNews 科技新報",
+          "score": 1
+        },
+        {
+          "title": "台股崩跌！他手上「握2檔ETF」超安心：一點都不怕看盤 - ETtoday財經雲",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2120.0,
+    "predicted": 2242.607666015625,
+    "pct_change": 5.783380472435142,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "張忠謀罕見吐真言！不認同「台積電是矽盾」 揭海外建廠關鍵：台灣缺電 - Yahoo新聞",
+          "score": 0
+        },
+        {
+          "title": "台積電擬德州設廠！當地民眾說明會公開反對　官員連忙緩頰 - NOWnews今日新聞",
+          "score": 0
+        },
+        {
+          "title": "台積電在內！外媒點名2027年「買進這3檔」 十年後會感謝自己 - 自由財經",
+          "score": 0
+        },
+        {
+          "title": "傳台積電、鴻海大量員工遭資遣？ 經濟部回應了 - 東森電視",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 215.5,
+    "predicted": 218.10499572753906,
+    "pct_change": 1.2088147227559454,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "今年經濟高速成長 鴻海董座劉揚偉示警：AI 競爭...空前強勁 - 經濟日報",
+          "score": 1
+        },
+        {
+          "title": "鴻海前11月營收突破10兆元 擴大AI工廠整合業務 | TVBS - LINE TODAY",
+          "score": 1
+        },
+        {
+          "title": "傳台積電、鴻海大量員工遭資遣？ 經濟部回應了 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "鴻海布局模組化機房- 日報 - 工商時報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3605.0,
+    "predicted": 3907.61669921875,
+    "pct_change": 8.394360588592233,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "聯發科AI轉型絕無僅有？ IC設計界：PC、手機衰退已「不分規格」 - DIGITIMES",
+          "score": -1
+        },
+        {
+          "title": "焦點股》聯發科：輝達出口限制趨嚴 反而受惠？ - 自由時報",
+          "score": 1
+        },
+        {
+          "title": "聯發科（2454）做什麼？傳洽談450億聯貸案，股價能否站穩4,000元？AI ASIC成長動能完整解析｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "score": 1
+        },
+        {
+          "title": "經長認台廠被delay 台股收跌343點 聯發科、台達電暴跌 - Yahoo股市",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 132.82000732421875,
+    "predicted": 140.690185546875,
+    "pct_change": 5.925446309790393,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Futures: Nvidia 10-Q, Broadcom Key After Stocks Rally Off Fed Lows - Investor's Business Daily",
+          "score": 1
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker - NPR",
+          "score": -1
+        },
+        {
+          "title": "Nvidia Outlines New Risks to Its Business in Filing - The New York Times",
+          "score": 0
+        },
+        {
+          "title": "‘Something doesn't add up’: Congress isn’t even close to done with Jensen Huang - Politico",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 349.0199890136719,
+    "predicted": 365.0619812011719,
+    "pct_change": 4.596296112676687,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Crash report reveals new details on Tesla crash in St. Clair County - WBRC",
+          "score": -1
+        },
+        {
+          "title": "Lucid wins direct-sales case in Pennsylvania as court strikes Tesla-only exemption for EV makers - Automotive News",
+          "score": 1
+        },
+        {
+          "title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030. - The Motley Fool",
+          "score": 1
+        },
+        {
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production - Electrek",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 437.8500061035156,
+    "predicted": 443.8620910644531,
+    "pct_change": 1.373092355174282,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock - 24/7 Wall St.",
+          "score": 1
+        },
+        {
+          "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
+          "score": 1
+        },
+        {
+          "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Falls 2.3% - Time to Sell? - MarketBeat",
+          "score": -1
+        },
+        {
+          "title": "Prediction: AMD Stock May Have More Upside Than Wall Street Expects - Yahoo Finance",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 50474.05078125,
+    "predicted": 49589.09765625,
+    "pct_change": -1.7532833432278048,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "川普家族也難逃這波崩跌！財富單日失血33億 今年已蒸發231億元 - 自由財經",
+          "score": -1
+        },
+        {
+          "title": "量子恐慌! 四百多天慘摔68% 比特幣陷入最長下跌週期創近3年新低| 國際 - Newtalk新聞",
+          "score": -1
+        },
+        {
+          "title": "富爸爸發文談「加密貨幣給我的課」：早期買賣 BTC 走技術面，崩跌時賣出仍賺錢 - 動區動趨",
+          "score": 1
+        },
+        {
+          "title": "比特幣投降訊號全面亮燈！K33：BTC 或已落底，後市恐以震盪整理為主 - 動區動趨",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1510.9599609375,
+    "predicted": 1481.4564208984375,
+    "pct_change": -1.9526354636661942,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Fed 點陣圖偏鷹》美股三大指數盤中下跌，比特幣跌回 5 萬美元下方、以太坊失守 1,500 美元 - 動區動趨",
+          "score": -1
+        },
+        {
+          "title": "Ethereum Institutional在阿布扎比設立首個全球辦公室，計劃2027年3月舉辦中東首屆論壇 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "FOMC 決議前夕》比特幣重返 5 萬美元、以太坊反彈站上 1,500 美元！ - 動區動趨",
+          "score": 0
+        },
+        {
+          "title": "Robinhood在美推出加密貨幣永續合約 比特幣、以太幣最高10倍槓桿 - 蕃新聞",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
