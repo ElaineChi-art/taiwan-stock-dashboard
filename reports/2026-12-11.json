@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 86.3499984741211,
+    "predicted": 92.95096588134766,
+    "pct_change": 7.6444325696251845,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "美股重挫拖累台股早盤殺逾1535點！0050跳空摔破88元開盤2分鐘爆量逾2萬張| 股市要聞| 股市 - UDN",
+          "score": -1
+        },
+        {
+          "title": "別把0050想得太溫柔！家長存股3年半賺一桶金他開槓桿買高點跌破百元慘虧| 存股族愛ETF | 股市 - UDN",
+          "score": 1
+        },
+        {
+          "title": "台股崩跌！他手上「握2檔ETF」超安心：一點都不怕看盤 - ETtoday財經雲",
+          "score": -1
+        },
+        {
+          "title": "台股上下半年兩樣情！定期定額滿13個月，0050、台積電穩守正報酬 - ETtoday財經雲",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2005.0,
+    "predicted": 2190.567626953125,
+    "pct_change": 9.255243239557357,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "台積電擬砸7461億德州設廠遭抗議！900名居民湧說明會 擔憂污染、噪音害房價下跌 - Yahoo股市",
+          "score": -1
+        },
+        {
+          "title": "台積電（2330）11 月營收 5,619 億元，前 11 月突破 5 兆元 - 口袋證券",
+          "score": 1
+        },
+        {
+          "title": "台股大逃殺！台積電領逾1300家大跳水 指數跌逾1800點 - 自由財經",
+          "score": -1
+        },
+        {
+          "title": "台積電點名設備商供貨不足 SpaceX自建晶片廠可望受惠 - 鉅亨網",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 208.0,
+    "predicted": 214.31829833984375,
+    "pct_change": 3.0376434326171875,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "今年經濟高速成長 鴻海董座劉揚偉示警：AI 競爭...空前強勁 - 經濟日報",
+          "score": 1
+        },
+        {
+          "title": "技嘉微星、廣達鴻海…輝達恐因「某一台廠」被重罰，市場狂猜誰！它股價一度跌8%，老董最新談話怎麼說 - 今周刊",
+          "score": -1
+        },
+        {
+          "title": "中華信評調升鴻海信用評等 AI伺服器成關鍵動能 - 自由時報",
+          "score": 0
+        },
+        {
+          "title": "劉揚偉再添國際榮譽！從電動車到機器人、鴻海加速AI轉型 - Yahoo新聞",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3570.0,
+    "predicted": 3812.13720703125,
+    "pct_change": 6.78255481880252,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "焦點股》聯發科：利多來了 對手博通調高AI營收預測 - 自由財經",
+          "score": 1
+        },
+        {
+          "title": "台達電崩8%、聯發科挫5%！台積電重摔100元至2010元 台股開低跌1814點失守37100點大關 - Yahoo股市",
+          "score": -1
+        },
+        {
+          "title": "ASIC 族群受青睞 高盛看好聯發科三大成長動能、重申7,100元目標價 - 經濟日報",
+          "score": 1
+        },
+        {
+          "title": "聯發科11月營收715億創新高！AI ASIC放量助攻　12月有望上看950億 - ETtoday財經雲",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 132.82000732421875,
+    "predicted": 141.53707885742188,
+    "pct_change": 6.563071113167776,
+    "news": {
+      "count": 12,
+      "score": -0.25,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low - Yahoo Finance",
+          "score": -1
+        },
+        {
+          "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings - The New York Times",
+          "score": -1
+        },
+        {
+          "title": "Why Nvidia Stock’s Jensen Huang Rally Has Faded - Barron's",
+          "score": 1
+        },
+        {
+          "title": "Nvidia filing calms investor fears over restatement, but worries linger - Reuters",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 349.0199890136719,
+    "predicted": 360.01129150390625,
+    "pct_change": 3.149189970836834,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target - WSJ",
+          "score": 0
+        },
+        {
+          "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says - Investor's Business Daily",
+          "score": 0
+        },
+        {
+          "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it - Yahoo Finance",
+          "score": 0
+        },
+        {
+          "title": "Berkeley police arrest man in stolen Tesla after Flock alert - The Berkeley Scanner",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 437.8500061035156,
+    "predicted": 454.9864807128906,
+    "pct_change": 3.9137774056176737,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center - TIKR.com",
+          "score": -1
+        },
+        {
+          "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
+          "score": 1
+        },
+        {
+          "title": "AMD Falls 4% Despite Broadcom Gaining 4% After an Upbeat Earnings Report, as AI Chip Stocks Go Their Separate Ways - The Globe and Mail",
+          "score": -1
+        },
+        {
+          "title": "AMD Stock: A More Compelling Buy as Nvidia Grapples with Governance Turmoil - Barchart.com",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 47065.328125,
+    "predicted": 49177.26953125,
+    "pct_change": 4.487255247941608,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "川普家族也難逃這波崩跌！財富單日失血33億 今年已蒸發231億元 - 自由財經",
+          "score": -1
+        },
+        {
+          "title": "比特幣投降訊號全面亮燈！K33：BTC 或已落底，後市恐以震盪整理為主 - 動區動趨",
+          "score": 0
+        },
+        {
+          "title": "AI恐慌延燒幣圈！比特幣單週重摔33％ 12月險成幣圈末日，市值60小時內蒸發近4000億美元 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "德林控股出清657.8枚比特幣套現4,913萬美元 全面償清礦機貸款、巴拉圭礦場收攤 - BigGo 財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1454.989990234375,
+    "predicted": 1499.135498046875,
+    "pct_change": 3.034076392882186,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "比特幣三倍槓桿ETF首日下跌16.5%，以太坊ETF下跌6.2% - 鉅亨網",
+          "score": -1
+        },
+        {
+          "title": "比特幣續跌至4.66萬鎂、以太坊探底1437，恐慌指數持平5、美股同步重挫 - 動區動趨",
+          "score": -1
+        },
+        {
+          "title": "比特幣反彈5.1萬鎂、以太坊回升近5%！恐慌指數5持平、Fed升息壓不住 - 動區動趨",
+          "score": 1
+        },
+        {
+          "title": "首批三倍槓桿比特幣與以太幣 ETF 正式登陸美國芝加哥期權交易所 - Yahoo股市",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
