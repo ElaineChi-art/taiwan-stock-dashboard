@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 91.0999984741211,
+    "predicted": 96.72250366210938,
+    "pct_change": 6.171795040792975,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "半年狂賺2億！0050股價86.X元可以買了嗎？權證小哥曝「抄底2訊號」沒輸過：比定期定額賺更多 - 今周刊",
+          "score": 1
+        },
+        {
+          "title": "ETF全沉在綠海裡！外資狠砍「0050」14.9萬張 失守90元大關 - 三立新聞",
+          "score": 0
+        },
+        {
+          "title": "0050爆4707萬股「一天翻11倍」！台股暴跌、小資族狂掃8檔ETF - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "台股上下半年兩樣情！定期定額滿13個月，0050、台積電穩守正報酬 - ETtoday財經雲",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2010.0,
+    "predicted": 2184.029296875,
+    "pct_change": 8.658173973880597,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "張忠謀：如果台積電突然停產，全球經濟將大幅下滑 - 哈佛商業評論繁體中文版",
+          "score": -1
+        },
+        {
+          "title": "科技股空頭止血？ 美股反彈、台積電ADR上漲2.07% - Yahoo新聞",
+          "score": 1
+        },
+        {
+          "title": "台積電最難複製不是技術 中芯前高層謝志峰：是這「3大關鍵」 - UDN",
+          "score": 0
+        },
+        {
+          "title": "台積電真正護城河曝光！中芯前高層謝志峰：最難複製不是技術 而是「這3大關鍵」 - 自由財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 206.0,
+    "predicted": 214.8157196044922,
+    "pct_change": 4.279475536161256,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "技嘉微星、廣達鴻海…輝達恐因「某一台廠」被重罰，市場狂猜誰！它股價一度跌8%，老董最新談話怎麼說 - 今周刊",
+          "score": -1
+        },
+        {
+          "title": "西進M型化》鴻海西進「回本」帳面價值翻10倍 - 自由財經",
+          "score": 0
+        },
+        {
+          "title": "鴻海董座劉揚偉獲香港城市大學頒授榮譽工程學博士 | MoneyDJ理財網 - LINE TODAY",
+          "score": 0
+        },
+        {
+          "title": "鴻海、益得等皆上榜 上市櫃五大天王出列 - UDN",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3485.0,
+    "predicted": 3600.3369140625,
+    "pct_change": 3.3095240763988523,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "聯發科11月營收衝破715億元創新高 AI晶片放量年增逾52％ - Yahoo股市",
+          "score": 1
+        },
+        {
+          "title": "台股暴跌逾2000點！收盤失守3萬7000點 台積電跌100元、聯發科重挫逾8％ | 信傳媒 - LINE TODAY",
+          "score": -1
+        },
+        {
+          "title": "台股暴跌2065點創史上第6大收盤跌點 台積電跌100元、台達電聯發科跌逾8% - 上報",
+          "score": -1
+        },
+        {
+          "title": "聯發科（2454）11 月營收創今年新高，股價漲 5.27% - 口袋證券",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 125.56999969482422,
+    "predicted": 136.40945434570312,
+    "pct_change": 8.632200905648078,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Howard Lutnick Scrambles to Locate a New Fall Guy for Nvidia Scandal - The New Republic",
+          "score": -1
+        },
+        {
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing - CNBC",
+          "score": 0
+        },
+        {
+          "title": "Nvidia releases delayed quarterly report - Fox Business",
+          "score": 0
+        },
+        {
+          "title": "DOJ accuses CEO of smuggling Nvidia chips to China - Fox Business",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 347.8699951171875,
+    "predicted": 353.4963684082031,
+    "pct_change": 1.6173781498804631,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside - WSB-TV",
+          "score": -1
+        },
+        {
+          "title": "Tesla faces wrongful death suit over crash that killed Georgia father and son - The Atlanta Journal-Constitution",
+          "score": -1
+        },
+        {
+          "title": "Tesla launches Cybercab service in Miami with $5 rides - NBC 6 South Florida",
+          "score": 0
+        },
+        {
+          "title": "Tesla expands driverless Cybercab Robotaxi rides to Miami - Teslarati",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 407.45001220703125,
+    "predicted": 430.25048828125,
+    "pct_change": 5.595895297858894,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027? - The Motley Fool",
+          "score": -1
+        },
+        {
+          "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center - TIKR.com",
+          "score": -1
+        },
+        {
+          "title": "AMD Stock Falls 6.9% to $407 as Chip Selloff Hits Nvidia - FinanceFeeds",
+          "score": -1
+        },
+        {
+          "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Jumps 3.1% - What's Next? - MarketBeat",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 47559.421875,
+    "predicted": 48997.92578125,
+    "pct_change": 3.024645484612506,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "交易員格格：CPI符合預期 比特幣為何再次下跌？ - 鉅亨網",
+          "score": -1
+        },
+        {
+          "title": "比特幣挖礦收益創歷史新低，雜湊價格跌至21美元——幣價翻倍仍難救獲利 - BigGo 財經",
+          "score": -1
+        },
+        {
+          "title": "比特幣再現2022年訊號，McGlone警告標普500恐回檔20% - BigGo 財經",
+          "score": 0
+        },
+        {
+          "title": "整理包／後量子密碼 PQC 是什麼？從網銀、個資風險到比特幣衝擊 一次看懂 | 整理包 | 專題 - 經濟日報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1459.2099609375,
+    "predicted": 1503.875732421875,
+    "pct_change": 3.0609557692217604,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "比特幣續跌至4.66萬鎂、以太坊探底1437，恐慌指數持平5、美股同步重挫 - 動區動趨",
+          "score": -1
+        },
+        {
+          "title": "加密市場全線下跌，資金費率顯示ETH看空情緒強於BTC，兩者均處看跌區間 - 鉅亨網",
+          "score": -1
+        },
+        {
+          "title": "首批三倍槓桿比特幣與以太幣 ETF 正式登陸美國芝加哥期權交易所 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "金色早報丨FDIC通過GENIUS法案最終實施規則 Vitalik稱以太坊優先推進PQAI共識升級 - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
