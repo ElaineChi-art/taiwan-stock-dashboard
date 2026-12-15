@@ -5,28 +5,28 @@
     "market": "tw",
     "binance": "",
     "last_close": 85.0,
-    "predicted": 91.15550231933594,
-    "pct_change": 7.241767434512868,
+    "predicted": 92.38492584228516,
+    "pct_change": 8.688148049747243,
     "news": {
       "count": 12,
-      "score": 0.0,
-      "label": "中性 ⚪",
+      "score": -0.167,
+      "label": "偏空 🔴",
       "samples": [
+        {
+          "title": "剛買0050就碰到大跌！股市小白慌了「怎熬過空頭」：都是辛苦錢 - ETtoday財經雲",
+          "score": -1
+        },
+        {
+          "title": "0050重挫逾25％下探86.75元！權證小哥曝兩大抄底訊號股民翻歷史走勢打臉恐套牢| 存股族愛ETF | 股市 - udn",
+          "score": -1
+        },
+        {
+          "title": "0050套牢別急賣？財經網紅回測：8次大跌「這三方法」最快解套 - TVBS新聞",
+          "score": -1
+        },
         {
           "title": "0050抱2個月從賺變虧！0056「還在水上」殘酷差距曝光 股海老牛一比感觸多 - FTNN 新聞網",
           "score": 1
-        },
-        {
-          "title": "0050今年漲3成，定期定額卻賠錢！同樣月存1萬，0056反而賺5％...現在該停扣0050？老牛揭2027年ETF布局3方向 - 今周刊",
-          "score": 1
-        },
-        {
-          "title": "0050重挫逾25％下探86.75元！權證小哥曝兩大抄底訊號股民翻歷史走勢打臉恐套牢| 存股族愛ETF | 股市 - UDN",
-          "score": -1
-        },
-        {
-          "title": "0050賠了20％「停損or續抱」？ 專家回測8次股災 最佳策略曝光 - Yahoo股市",
-          "score": -1
         }
       ]
     }
@@ -37,15 +37,15 @@
     "market": "tw",
     "binance": "",
     "last_close": 2000.0,
-    "predicted": 2128.97021484375,
-    "pct_change": 6.4485107421875,
+    "predicted": 2159.23876953125,
+    "pct_change": 7.9619384765625,
     "news": {
       "count": 12,
       "score": -0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "科技、金融股成重災區！美股週一全面下挫 台積電ADR跌逾2％ - Yahoo股市",
+          "title": "遭爆護盤台積電慘賠104億　台銀發聲駁斥 - ETtoday財經雲",
           "score": -1
         },
         {
@@ -57,7 +57,7 @@
           "score": 0
         },
         {
-          "title": "台積電員工免教召？國防部認優先緩召 | NOWNEWS今日新聞 - LINE TODAY",
+          "title": "台股收跌926點 台積電收2000元 - Yahoo新聞",
           "score": 0
         }
       ]
@@ -69,8 +69,8 @@
     "market": "tw",
     "binance": "",
     "last_close": 206.0,
-    "predicted": 208.03981018066406,
-    "pct_change": 0.9901991168272148,
+    "predicted": 219.11610412597656,
+    "pct_change": 6.3670408378527,
     "news": {
       "count": 12,
       "score": 0.167,
@@ -89,7 +89,7 @@
           "score": 0
         },
         {
-          "title": "蘋果手機、平板、NB新品下季爆發 鴻海、廣達等進補 | 產業熱點 | 產業 - 經濟日報",
+          "title": "鴻海首獲穆迪A2信用評等 展望「穩定」 - Yahoo 財經",
           "score": 0
         }
       ]
@@ -101,19 +101,19 @@
     "market": "tw",
     "binance": "",
     "last_close": 3355.0,
-    "predicted": 3606.8818359375,
-    "pct_change": 7.507655318554396,
+    "predicted": 3533.080078125,
+    "pct_change": 5.3079009873323395,
     "news": {
       "count": 12,
       "score": 0.25,
       "label": "偏多 🟢",
       "samples": [
         {
-          "title": "谷歌TPU v10台美ASIC業者爭搶法人示警聯發科成長動能遇考驗- 日報 - 工商時報",
+          "title": "ASIC兩樣情！聯發科吞連2跌大噴295億元 「這檔」卻一度亮燈大漲7.30%炸146億元 - Yahoo股市",
           "score": 1
         },
         {
-          "title": "台股開低早盤重挫700點！台積電一度跌破2,000元 聯發科攜鴻海力抗空 - UDN",
+          "title": "台股開低早盤重挫700點！台積電一度跌破2,000元 聯發科攜鴻海力抗空 - 經濟日報",
           "score": -1
         },
         {
@@ -133,11 +133,11 @@
     "market": "us",
     "binance": "",
     "last_close": 123.62000274658203,
-    "predicted": 132.2149200439453,
-    "pct_change": 6.952691398157182,
+    "predicted": 129.55531311035156,
+    "pct_change": 4.8012540300106386,
     "news": {
       "count": 12,
-      "score": 0.167,
+      "score": 0.25,
       "label": "偏多 🟢",
       "samples": [
         {
@@ -149,11 +149,11 @@
           "score": 1
         },
         {
-          "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang - The New York Times",
-          "score": 0
+          "title": "DeepSeek says it trained AI upgrade on Nvidia and Huawei chips - Digg",
+          "score": 1
         },
         {
-          "title": "Rival firms look to take bites from Nvidia's market share - BBC",
+          "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
           "score": 0
         }
       ]
@@ -165,27 +165,27 @@
     "market": "us",
     "binance": "",
     "last_close": 362.57000732421875,
-    "predicted": 352.1224365234375,
-    "pct_change": -2.8815320047801922,
+    "predicted": 353.3429870605469,
+    "pct_change": -2.544893421209232,
     "news": {
       "count": 12,
-      "score": -0.083,
-      "label": "中性 ⚪",
+      "score": -0.25,
+      "label": "偏空 🔴",
       "samples": [
         {
           "title": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices - Investor's Business Daily",
           "score": -1
         },
         {
-          "title": "Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump - Investor's Business Daily",
-          "score": 1
+          "title": "Tesla's merger premium is gone. SpaceX has nearly erased its losses. - Yahoo Finance",
+          "score": -1
         },
         {
           "title": "'More fake news': Elon Musk rips Miami Cybercab crash coverage, defends Tesla - WPEC",
           "score": -1
         },
         {
-          "title": "'Elon Take the Wheel': A Tesla Critic Pleas for Safer Self-Driving - Bloomberg",
+          "title": "Tesla Engineer Reveals Clever New Way To Add Winter Range - InsideEVs",
           "score": 0
         }
       ]
@@ -197,20 +197,16 @@
     "market": "us",
     "binance": "",
     "last_close": 408.5,
-    "predicted": 448.6548767089844,
-    "pct_change": 9.829835179677938,
+    "predicted": 425.98822021484375,
+    "pct_change": 4.281082059937271,
     "news": {
       "count": 12,
-      "score": 0.25,
+      "score": 0.167,
       "label": "偏多 🟢",
       "samples": [
         {
           "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom - TIKR.com",
           "score": -1
-        },
-        {
-          "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027? - Yahoo Finance",
-          "score": 1
         },
         {
           "title": "AMD Stock Rises Amid GSA Wins for the Chipmaker - TipRanks",
@@ -219,6 +215,10 @@
         {
           "title": "Stifel reiterates AMD stock Buy rating after mid-quarter update call - Investing.com Canada",
           "score": 1
+        },
+        {
+          "title": "Advanced Micro Devices (NASDAQ:AMD) Shares Down 2.8% After Analyst Downgrade - MarketBeat",
+          "score": -1
         }
       ]
     }
@@ -228,28 +228,28 @@
     "name": "比特幣",
     "market": "crypto",
     "binance": "BTCUSDT",
-    "last_close": 44238.890625,
-    "predicted": 48818.9140625,
-    "pct_change": 10.352934652732378,
+    "last_close": 44633.23046875,
+    "predicted": 47786.19921875,
+    "pct_change": 7.064173300670124,
     "news": {
       "count": 12,
-      "score": 0.083,
-      "label": "中性 ⚪",
+      "score": -0.167,
+      "label": "偏空 🔴",
       "samples": [
         {
-          "title": "分析師：比特幣價格偏離長期趨勢程度或創歷史之最，仍看好其長期漲至50萬美元以上 - 鉅亨網",
-          "score": 1
-        },
-        {
-          "title": "比特幣與美股連動逼近歷史新高 華爾街資產配置邏輯面臨考驗 - Yahoo股市",
-          "score": 1
-        },
-        {
-          "title": "比特幣自高點重挫66% 分析師示警恐成史上最劇烈熊市 - Yahoo股市",
+          "title": "快訊｜比特幣跌破4.4萬美元 24小時重挫近8%、全網爆倉逾6.6億美元 - 品傳媒",
           "score": -1
         },
         {
-          "title": "Ansem：做多比特幣和做空Anthropic是其10月以來最糟糕的兩筆交易 - 鉅亨網",
+          "title": "24小時再跌7.51%！比特幣跌破4.4萬美元 - 鉅亨網",
+          "score": -1
+        },
+        {
+          "title": "海斯稱「黃仁勳銀行玩完了」 比特幣將迎陣痛期 預測聯準會將轉向救市 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "Zcash跌至四個月低點，Arthur Hayes押注比特幣復甦帶動377%漲勢 - BigGo 財經",
           "score": 0
         }
       ]
@@ -260,16 +260,20 @@
     "name": "以太幣",
     "market": "crypto",
     "binance": "ETHUSDT",
-    "last_close": 1369.7099609375,
-    "predicted": 1435.3853759765625,
-    "pct_change": 4.794841018321198,
+    "last_close": 1370.530029296875,
+    "predicted": 1508.1097412109375,
+    "pct_change": 10.038431042962642,
     "news": {
       "count": 12,
-      "score": -0.083,
-      "label": "中性 ⚪",
+      "score": 0.167,
+      "label": "偏多 🟢",
       "samples": [
         {
-          "title": "盤中速報 - 以太幣經典大漲9.29%，報5.06美元 - 鉅亨網",
+          "title": "以太幣自高點暴跌72%，幣安槓桿卻逼近歷史新高 - BigGo 財經",
+          "score": 1
+        },
+        {
+          "title": "Tom Lee 喊「市場拋售已近尾聲」！BitMine 增持逾 7,500 枚 ETH 、總持倉突破 610.9 萬枚 - 區塊客",
           "score": 1
         },
         {
@@ -277,12 +281,8 @@
           "score": -1
         },
         {
-          "title": "快訊｜比特幣跌破4.6萬美元 以太幣24小時重挫近6%失守1,400美元 - 品傳媒",
-          "score": -1
-        },
-        {
-          "title": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過17.83億美元，BETA(BETA)24小時漲幅達64% - TradingView",
-          "score": 0
+          "title": "盤中速報 - 以太幣經典大漲9.29%，報5.06美元 - 鉅亨網",
+          "score": 1
         }
       ]
     }
