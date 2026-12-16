@@ -4,20 +4,16 @@
     "name": "元大台灣50",
     "market": "tw",
     "binance": "",
-    "last_close": 85.94999694824219,
-    "predicted": 91.89848327636719,
-    "pct_change": 6.920868573976902,
+    "last_close": 86.5,
+    "predicted": 92.60199737548828,
+    "pct_change": 7.054332225998013,
     "news": {
       "count": 12,
-      "score": -0.417,
+      "score": -0.25,
       "label": "偏空 🔴",
       "samples": [
         {
-          "title": "剛買0050就碰到大跌！股市小白慌了「怎熬過空頭」：都是辛苦錢 - ETtoday財經雲",
-          "score": -1
-        },
-        {
-          "title": "0050重挫逾25％下探86.75元！權證小哥曝兩大抄底訊號股民翻歷史走勢打臉恐套牢| 存股族愛ETF | 股市 - UDN",
+          "title": "今年才開始玩台股！他買0050、台達電「5檔全套牢」賠逾21萬 最慘部位狂虧30％ - Yahoo股市",
           "score": -1
         },
         {
@@ -25,8 +21,12 @@
           "score": -1
         },
         {
-          "title": "0056 元大高股息- 惨Y🫣又跌得淅瀝嘩啦- 股市爆料同學會 - CMoney",
+          "title": "12/16 ETF 三大法人買賣超日榜｜合計買超最多00990A(主動元大AI新經濟)、賣超最多00406A(主動中信台灣收益)-ETF股長 - CMoney投資網誌",
           "score": -1
+        },
+        {
+          "title": "台股殺破底！0050領5大重量級ETF臉綠　00919陷貼息 - ETtoday財經雲",
+          "score": 0
         }
       ]
     }
@@ -36,28 +36,28 @@
     "name": "台積電",
     "market": "tw",
     "binance": "",
-    "last_close": 2010.0,
-    "predicted": 2108.2041015625,
-    "pct_change": 4.885776197139304,
+    "last_close": 2020.0,
+    "predicted": 2104.583251953125,
+    "pct_change": 4.187289700649752,
     "news": {
       "count": 12,
       "score": -0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "台積電遭錯殺？高盛逆勢上調獲利預測 目標價喊3500元 - 鉅亨網",
-          "score": 1
-        },
-        {
-          "title": "台股早盤跌逾千點失守35000點關卡 台積電跌40元失守2千元 - Yahoo新聞",
+          "title": "台股開低早盤重挫700點！台積電一度跌破2,000元 聯發科攜鴻海力抗空 - UDN",
           "score": -1
         },
         {
-          "title": "台積電跌20元至1980　台股跌533點至35568 - ETtoday財經雲",
-          "score": -1
+          "title": "台積電在美國「被集體訴訟」了 官方最新回應曝 - 三立新聞",
+          "score": 0
         },
         {
-          "title": "台積電在美國被告了 回應曝光 - 自由財經",
+          "title": "台積電美廠陷性別歧視訴訟！公司律師回應了 - Yahoo新聞",
+          "score": 0
+        },
+        {
+          "title": "台積電美國廠爆性別歧視！主管遭控開會秀比基尼照　官方回應了 - ETtoday財經雲",
           "score": 0
         }
       ]
@@ -68,9 +68,9 @@
     "name": "鴻海",
     "market": "tw",
     "binance": "",
-    "last_close": 209.0,
-    "predicted": 215.45986938476562,
-    "pct_change": 3.0908465955816387,
+    "last_close": 212.0,
+    "predicted": 211.3745880126953,
+    "pct_change": -0.29500565438900356,
     "news": {
       "count": 12,
       "score": 0.083,
@@ -85,11 +85,11 @@
           "score": 0
         },
         {
-          "title": "鴻海擴大再生能源布局！ 今豪砸近47億取得台灣和暄綠能100%股權 - Yahoo股市",
+          "title": "鴻海又逼近「郭董退休價」...已是甜甜價？分析師曝：想介入觀察2大條件 - Yahoo股市",
           "score": 0
         },
         {
-          "title": "穆迪給鴻海打分數！「A2」信評到手 兜裡1.4兆現金底氣驚人 - 三立新聞",
+          "title": "鴻海46億拓展綠能版圖 - 經濟日報",
           "score": 0
         }
       ]
@@ -100,29 +100,29 @@
     "name": "聯發科",
     "market": "tw",
     "binance": "",
-    "last_close": 3555.0,
-    "predicted": 3552.596923828125,
-    "pct_change": -0.06759707937763712,
+    "last_close": 3510.0,
+    "predicted": 3497.11767578125,
+    "pct_change": -0.36701778400997154,
     "news": {
       "count": 12,
-      "score": 0.417,
+      "score": 0.167,
       "label": "偏多 🟢",
       "samples": [
+        {
+          "title": "台股開低早盤重挫700點！台積電一度跌破2,000元 聯發科攜鴻海力抗空 - UDN",
+          "score": -1
+        },
+        {
+          "title": "聯發科擁AI獨家專利收服4大巨頭老牌法人喊年賺近300元趁回檔撿看漲77％ - 上市櫃 - 旺得富理財網",
+          "score": 1
+        },
         {
           "title": "ASIC兩樣情！聯發科吞連2跌大噴295億元 「這檔」卻一度亮燈大漲7.30%炸146億元 - Yahoo股市",
           "score": 1
         },
         {
-          "title": "谷歌TPU v10台美ASIC業者爭搶法人示警聯發科成長動能遇考驗- 日報 - 工商時報",
+          "title": "大漲快1000點 台積電、聯發科、台達電、鴻海、廣達今天能追嗎? - 鉅亨網",
           "score": 1
-        },
-        {
-          "title": "快訊／熱錢回來了！台股翻紅勁揚608點 「ASIC三雄」聯手反攻、聯發科漲逾5%、創意、世芯登頂漲停 - Yahoo股市",
-          "score": 1
-        },
-        {
-          "title": "快訊／台股開盤「重挫近千點」失守36K 聯發科跌幅3.28% - 上報Up Media",
-          "score": -1
         }
       ]
     }
@@ -133,27 +133,27 @@
     "market": "us",
     "binance": "",
     "last_close": 123.62000274658203,
-    "predicted": 130.41616821289062,
-    "pct_change": 5.497626043772678,
+    "predicted": 131.45030212402344,
+    "pct_change": 6.334168583941328,
     "news": {
       "count": 12,
       "score": -0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "NVDA: Nvidia Stock Hits Fresh 52-Week Low as AI Fears Deepen - Yahoo Finance",
+          "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. - Barron's",
           "score": -1
         },
         {
-          "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times",
+          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times",
           "score": 0
         },
         {
-          "title": "Lutnick threatens cease and desist against lawyer - Politico",
+          "title": "Nvidia hires a corporate babysitter : The Indicator from Planet Money - NPR",
           "score": 0
         },
         {
-          "title": "As Nvidia chips grew in strength, China's military emerged as an eager buyer, records show - CBS News",
+          "title": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup - Reuters",
           "score": 0
         }
       ]
@@ -165,28 +165,28 @@
     "market": "us",
     "binance": "",
     "last_close": 362.57000732421875,
-    "predicted": 356.8200988769531,
-    "pct_change": -1.5858753705802036,
+    "predicted": 355.1962890625,
+    "pct_change": -2.0337364130411912,
     "news": {
       "count": 12,
-      "score": 0.25,
-      "label": "偏多 🟢",
+      "score": 0.0,
+      "label": "中性 ⚪",
       "samples": [
         {
           "title": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle - Reuters",
           "score": 1
         },
         {
-          "title": "Tesla Quietly Removes China From FSD Subscription List as Europe Gives Musk A Major Win - Yahoo Finance",
-          "score": 1
-        },
-        {
-          "title": "Dad, 14-year-old son killed after Tesla doors wouldn’t open following fiery crash, lawsuit says - WOWT",
+          "title": "Dad, 14-year-old son killed after Tesla doors wouldn’t open following fiery crash, lawsuit says - KCRG",
           "score": -1
         },
         {
-          "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dav - Benzinga",
-          "score": 1
+          "title": "GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape - WSJ",
+          "score": 0
+        },
+        {
+          "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM - The New York Times",
+          "score": 0
         }
       ]
     }
@@ -197,12 +197,12 @@
     "market": "us",
     "binance": "",
     "last_close": 408.5,
-    "predicted": 461.9823303222656,
-    "pct_change": 13.092369723932833,
+    "predicted": 430.42962646484375,
+    "pct_change": 5.368329611956854,
     "news": {
       "count": 12,
-      "score": 0.167,
-      "label": "偏多 🟢",
+      "score": 0.0,
+      "label": "中性 ⚪",
       "samples": [
         {
           "title": "AMD Shares Rise 4% After Key Trading Signal - Benzinga",
@@ -217,8 +217,8 @@
           "score": -1
         },
         {
-          "title": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - Yahoo Finance",
-          "score": 1
+          "title": "AMD Stock: Why You Should Consider Put Options (Rating Downgrade) (NASDAQ:AMD) - Seeking Alpha",
+          "score": -1
         }
       ]
     }
@@ -228,28 +228,28 @@
     "name": "比特幣",
     "market": "crypto",
     "binance": "BTCUSDT",
-    "last_close": 44976.44140625,
-    "predicted": 49061.5625,
-    "pct_change": 9.082801942579488,
+    "last_close": 44169.390625,
+    "predicted": 47876.203125,
+    "pct_change": 8.392265429856154,
     "news": {
       "count": 12,
-      "score": -0.083,
-      "label": "中性 ⚪",
+      "score": -0.25,
+      "label": "偏空 🔴",
       "samples": [
         {
-          "title": "美元指數衝上 21 個月新高 比特幣週二跌破 4.4 萬美元關卡 - Yahoo股市",
-          "score": 1
+          "title": "比特幣新買家陷集體虧損 現貨ETF投資人平均浮虧 42% - 鉅亨網",
+          "score": -1
+        },
+        {
+          "title": "比特幣恐崩跌94%剩3000美元！知名空頭示警：微策略也可能撐不住 - Yahoo股市",
+          "score": -1
         },
         {
           "title": "觀點投書：量子電腦會偷走你的比特幣嗎？44 小時跌掉29% 之後，把已知、未知和兩派說法一次攤開| 王柏鑑 | 評論 - 風傳媒",
           "score": -1
         },
         {
-          "title": "比特幣60.7% 供應陷虧損！K33：2015 年以來最慘熊市| 動區動趨-最具影響力的區塊鏈新聞媒體 - 動區動趨",
-          "score": -1
-        },
-        {
-          "title": "唱空比特幣逾十年！Peter Schiff 嘲諷「倒閉清倉大拍賣」：年底恐崩至 2.5 萬美元 - 區塊客",
+          "title": "比特幣反彈乏力、 ETF 連 4 日失血近 7.8 億美元！以太幣 ETF 逆勢吸金 - 區塊客",
           "score": 0
         }
       ]
@@ -260,9 +260,9 @@
     "name": "以太幣",
     "market": "crypto",
     "binance": "ETHUSDT",
-    "last_close": 1405.8399658203125,
-    "predicted": 1450.5435791015625,
-    "pct_change": 3.179850791563269,
+    "last_close": 1376.969970703125,
+    "predicted": 1425.7679443359375,
+    "pct_change": 3.543866218657963,
     "news": {
       "count": 12,
       "score": -0.083,
@@ -273,16 +273,16 @@
           "score": -1
         },
         {
-          "title": "比特幣跌穿44172、以太坊回歸1370鎂，恐懼指數回升「6」續走低| 動區動趨-最具影響力的區塊鏈新聞媒體 - 動區動趨",
+          "title": "比特幣跌穿44172、以太坊回歸1370鎂，恐懼指數回升「6」續走低 - 動區動趨",
           "score": 1
         },
         {
-          "title": "盤中速報 - 以太幣大跌8.23%，報1,364.53美元 - 鉅亨網",
-          "score": -1
+          "title": "Hyperliquid 11月營收近以太坊加Solana兩倍 HYPE幣逆勢漲逾4% - 蕃新聞",
+          "score": 1
         },
         {
-          "title": "以太坊驚現 20 億美元解押潮！近 146 萬枚 ETH 排隊提領、規模達待質押量近 4.8 倍 - 區塊客",
-          "score": 0
+          "title": "快訊｜比特幣跌破4.6萬美元 以太幣24小時重挫近6%失守1,400美元 - 蕃新聞",
+          "score": -1
         }
       ]
     }
