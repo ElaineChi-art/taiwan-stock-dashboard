@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 89.94999694824219,
+    "predicted": 92.1571273803711,
+    "pct_change": 2.453730413575115,
+    "news": {
+      "count": 12,
+      "score": -0.25,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "剛買0050就碰到大跌！股市小白慌了「怎熬過空頭」：都是辛苦錢 - ETtoday財經雲",
+          "score": -1
+        },
+        {
+          "title": "0050套牢該停損還是續抱？達人回測8次大跌「這樣做」竟全部最早回本- 理財 - 工商時報",
+          "score": -1
+        },
+        {
+          "title": "0050套牢別急賣？財經網紅回測：8次大跌「這三方法」最快解套 - TVBS新聞",
+          "score": -1
+        },
+        {
+          "title": "0050套牢該停損還是續抱？專家揪出50檔成分股「拖油瓶」是它 跌破7成殺最兇 | 張庭維 | 新聞 - 風傳媒",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2090.0,
+    "predicted": 2081.0576171875,
+    "pct_change": -0.427865206339713,
+    "news": {
+      "count": 12,
+      "score": 0.25,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "台股早盤漲逾千點站上38000點 台積電漲70元 - Yahoo新聞",
+          "score": 1
+        },
+        {
+          "title": "高盛看好台積電「目標價3500」樂觀情況上看5000元 - 東森電視",
+          "score": 1
+        },
+        {
+          "title": "億元操盤手3／昔日台積電工程師靠漲價股大賺！明年卻不看好 點名3大新題材 - 鏡週刊Mirror Media",
+          "score": 1
+        },
+        {
+          "title": "台股大V轉！台積電領1295家反攻 指數收漲764點 - 自由財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 216.0,
+    "predicted": 212.47845458984375,
+    "pct_change": -1.6303450972945603,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "鴻海多元併購策略拓業務契機 獲台灣併購金鑫獎肯定 - 台視全球資訊網",
+          "score": 0
+        },
+        {
+          "title": "鴻海插旗波蘭電動車市場 212億元投資案明年Q2完成 - 自由財經",
+          "score": 0
+        },
+        {
+          "title": "鴻海砸6億歐元攜手波蘭打造電動車！首輛車拚2029年底出廠 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "鴻海攜手EMP設合資公司打造波蘭首款自主研發電動車- 財經 - 華視新聞網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3610.0,
+    "predicted": 3563.378662109375,
+    "pct_change": -1.2914498030644044,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "AI籌不到錢訂單恐取消！2027法人必收台積電、聯發科等3檔：最慘EPS下修16％ - 上市櫃 - 旺得富理財網",
+          "score": -1
+        },
+        {
+          "title": "別急著看衰晶片股！路透專欄點名台積電、聯發科迎強勁成長 - 自由財經",
+          "score": 1
+        },
+        {
+          "title": "IC設計漲跌互見！「這檔」連4漲16.6%、聯發科續揚狂噴339億元 世芯卻翻黑下挫 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "聯發科傳擬混搭台積CoWoS與英特爾EMIB！Google TPU v10有望率先試水溫 - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 123.27999877929688,
+    "predicted": 126.17195129394531,
+    "pct_change": 2.3458408040916527,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery - Yahoo Finance",
+          "score": -1
+        },
+        {
+          "title": "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation - The New York Times",
+          "score": 0
+        },
+        {
+          "title": "Stolen Nvidia chips worth $200 million recovered from trailers in California - NBC News",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 363.55999755859375,
+    "predicted": 354.4224548339844,
+    "pct_change": -2.513352070076606,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "Tesla Won Europe's Vote. A Million Subscribers Could Lift Free Cash By A Third. Buy At $366? - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle - Reuters",
+          "score": 1
+        },
+        {
+          "title": "Caught on video: Tesla Cybercab drives onto Miami Beach Beachwalk - NBC 6 South Florida",
+          "score": 0
+        },
+        {
+          "title": "Tesla Seeks California’s Blessing to Test Driverless Vehicles - Bloomberg",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 454.45001220703125,
+    "predicted": 430.8738708496094,
+    "pct_change": -5.187840405796144,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027? - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+          "score": 0
+        },
+        {
+          "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders - The Motley Fool",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 44854.6015625,
+    "predicted": 49237.83984375,
+    "pct_change": 9.772103928160938,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "比特幣恐崩跌94%剩3000美元！知名空頭示警：微策略也可能撐不住 - Yahoo股市",
+          "score": -1
+        },
+        {
+          "title": "比特幣新買家陷集體虧損 現貨ETF投資人平均浮虧 42% - 財經新聞 - 玩股網",
+          "score": -1
+        },
+        {
+          "title": "Strategy 錢包轉出 26,967 枚比特幣！價值 11.8 億美元 - 動區動趨",
+          "score": 0
+        },
+        {
+          "title": "7-ELEVEN 攜手幣託推年底加碼祭！OPENPOINT 換穩定幣放大1.5 倍再抽比特幣| 產業動態| 商情 - 經濟日報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1401.47998046875,
+    "predicted": 1435.4150390625,
+    "pct_change": 2.4213730532490243,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "比特幣探底4.25萬回升4.4萬、以太坊守住1305防線，恐懼指數8極度恐慌 - 動區動趨",
+          "score": 1
+        },
+        {
+          "title": "【幣價】以太幣被USDT超車跌到第三，1,400美元究竟還守得住嗎？ - Knowing 新聞",
+          "score": -1
+        },
+        {
+          "title": "以太坊研究員Justin Drake敦促Tornado Cash用戶未來幾天內提取資金，稱BN254可能遭遇嚴重攻擊 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "以太坊研究員再發警告！敦促 Tornado Cash 用戶「數日內撤資」，3.6 億美元資產仍面臨風險 - 區塊客",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
