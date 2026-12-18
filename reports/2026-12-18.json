@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 90.0,
+    "predicted": 89.28952026367188,
+    "pct_change": -0.7894219292534723,
+    "news": {
+      "count": 12,
+      "score": -0.25,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "0050投入75萬慘賠20萬！新手越攤越套剩10萬閒錢股民揭3種資金配置方向| 存股族愛ETF | 股市 - UDN",
+          "score": -1
+        },
+        {
+          "title": "剛買0050就碰到大跌！股市小白慌了「怎熬過空頭」：都是辛苦錢 - ETtoday財經雲",
+          "score": -1
+        },
+        {
+          "title": "0050套牢該停損還是續抱？達人回測8次大跌「這樣做」竟全部最早回本- 理財 - 工商時報",
+          "score": -1
+        },
+        {
+          "title": "ETF規模戰再起！0050 1拆4後規模狂增 006208分割迎戰009816 - 工商時報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2125.0,
+    "predicted": 2103.354736328125,
+    "pct_change": -1.018600643382353,
+    "news": {
+      "count": 12,
+      "score": 0.25,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "台股重返3萬9！台積電衝上2160元 聯發科、日月光飆漲4% - Yahoo股市",
+          "score": 1
+        },
+        {
+          "title": "美股收盤》輝達強彈近12％！道瓊飆千點 台積電ADR漲逾7％ - 自由財經",
+          "score": 1
+        },
+        {
+          "title": "台積電德州設廠拍板 直面馬斯克Terafab 台廠誰能兩邊賺？ - 工商時報",
+          "score": 1
+        },
+        {
+          "title": "台積電員工不會被教召？國防部：重要國防工業有緩召機制 - udn",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 222.5,
+    "predicted": 212.46392822265625,
+    "pct_change": -4.510594057233146,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "鴻佰爆晶片失竊案 法人評估鴻海營運影響有限、長線仍看好 - 經濟日報",
+          "score": 1
+        },
+        {
+          "title": "鴻海子公司爆內鬼「偷輝達晶片」！官方震怒全數解僱 竹檢聲押11人獲准 - Yahoo新聞",
+          "score": 0
+        },
+        {
+          "title": "鴻海攜手樂天醫藥開發AI治療規劃軟體 推進頭頸癌光免疫療法精準化 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "鴻海子公司爆內鬼「走私輝達晶片」！謝金河揭台廠代價 - Yahoo股市",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3630.0,
+    "predicted": 3664.494140625,
+    "pct_change": 0.9502518078512396,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "台股翻身戰3／台積電竟不是首選！連乾文更看好聯發科 背後原因曝 - 三立新聞",
+          "score": 1
+        },
+        {
+          "title": "聯發科投資小晶片公司 TYLsemi，鎖定 AI 資料中心客製化晶片 - TechNews 科技新報",
+          "score": 0
+        },
+        {
+          "title": "博通喊旺 AI 晶片！聯發科、世芯、創意包辦成交值前5名3席 - 經濟日報",
+          "score": 0
+        },
+        {
+          "title": "全球IC設計十強營收飆81% 輝達獨占65%、聯發科等三台廠入榜 - UDN",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 137.77000427246094,
+    "predicted": 127.82544708251953,
+    "pct_change": -7.218231023840681,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded - CNN",
+          "score": -1
+        },
+        {
+          "title": "Commerce Secretary Lutnick defends Nvidia’s Jensen Huang in Senate hearing, then says he should be investigated - The Washington Post",
+          "score": 0
+        },
+        {
+          "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+          "score": 0
+        },
+        {
+          "title": "Nvidia Reportedly Hired Lobbyists And PR Firms To Shape Chip Export Policy, As Howard Lutnick Defends Jensen Huang - Yahoo Finance Singapore",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 376.0299987792969,
+    "predicted": 362.9779357910156,
+    "pct_change": -3.4710164164167905,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here's How Much His Gain Has Grown - 24/7 Wall St.",
+          "score": 1
+        },
+        {
+          "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’ - WSJ",
+          "score": 0
+        },
+        {
+          "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors? - The Motley Fool",
+          "score": 0
+        },
+        {
+          "title": "Tesla: This Could Get Ugly (NASDAQ:TSLA) - Seeking Alpha",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 507.17999267578125,
+    "predicted": 453.6681823730469,
+    "pct_change": -10.55085198065812,
+    "news": {
+      "count": 12,
+      "score": 0.417,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "Why Nvidia, AMD and Broadcom Stocks Are Sliding After Hours Following Thursday’s Rally — and What Wall Street Sees Next - TipRanks",
+          "score": 1
+        },
+        {
+          "title": "Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Rally on Trump's China Talks - 24/7 Wall St.",
+          "score": 1
+        },
+        {
+          "title": "AMD Stock $471: Adds to 9% Jump Before the Lutnick Hearing - FinanceFeeds",
+          "score": 1
+        },
+        {
+          "title": "A 65-Year-Old Who Bought 1,000 AMD Shares at $139 Just Watched Trump’s Dinner With Xi Send It Up 7%. Here’s How Much His Gain Has Grown - Yahoo Finance",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 44617.390625,
+    "predicted": 47310.16015625,
+    "pct_change": 6.035246556398097,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "比特幣大跌重創川普家族兩大企業！股價狂瀉8成、投資人慘賠29億美元 - PChome Online 新聞",
+          "score": -1
+        },
+        {
+          "title": "投資人賠29億美元！比特幣暴跌 川普家族加密企業翻車 - Yahoo股市",
+          "score": -1
+        },
+        {
+          "title": "美國現貨比特幣ETF遭逢連續撤資潮 單日淨流出達8935萬美元 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "量子威脅下以太坊罕見跑贏比特幣，市場正為區塊鏈應對密碼學風險的能力定價 - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1431.949951171875,
+    "predicted": 1474.7691650390625,
+    "pct_change": 2.990273077082424,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "比特幣走跌、以太幣與山寨幣齊揚，ETF資金外流突破10億美元 - BigGo 財經",
+          "score": 1
+        },
+        {
+          "title": "THORChain攔截針對以太坊跨鏈通道的雙花攻擊嘗試 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "比特幣 ETF 連 6 日失血逾 11 億美元！以太幣 ETF 逆勢吸金，機構資金風向生變？ - 區塊客",
+          "score": 0
+        },
+        {
+          "title": "以太坊基金會 7 人揪出更強橢圓曲線攻擊！Justin Drake 催大型機構盡快遷資，幣安進堡壘模式 - 動區動趨",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
