@@ -4,25 +4,25 @@
     "name": "元大台灣50",
     "market": "tw",
     "binance": "",
-    "last_close": 93.1500015258789,
-    "predicted": 90.41473388671875,
-    "pct_change": -2.936411802849241,
+    "last_close": 90.0,
+    "predicted": 85.66378021240234,
+    "pct_change": -4.818021986219618,
     "news": {
       "count": 12,
-      "score": 0.0,
-      "label": "中性 ⚪",
+      "score": 0.25,
+      "label": "偏多 🟢",
       "samples": [
         {
           "title": "無懼台股震盪 0050投資人數突破417萬再創新高 - 自由財經",
           "score": 1
         },
         {
-          "title": "0050投入75萬慘賠20萬！新手越攤越套剩10萬閒錢股民揭3種資金配置方向| 存股族愛ETF | 股市 - UDN",
-          "score": -1
+          "title": "38檔ETF投資人數寫新高 - UDN",
+          "score": 1
         },
         {
-          "title": "0050最強對手捲土重來？受益人飆76萬「這檔市值型ETF」分割案拍板每年管理費、經理費比較曝光 - FTNN 新聞網",
-          "score": 0
+          "title": "0050等站回月線再買更安全？以為躲過股災、卻恐少賺500萬 清流君揭擇時5大盲點 - Newtalk新聞",
+          "score": 1
         },
         {
           "title": "0050股民衝破417萬人！下半年狂吸逾93萬粉 吸金6165億元 - Yahoo股市",
@@ -36,28 +36,28 @@
     "name": "台積電",
     "market": "tw",
     "binance": "",
-    "last_close": 2195.0,
-    "predicted": 2115.6435546875,
-    "pct_change": -3.615327804669704,
+    "last_close": 2125.0,
+    "predicted": 2120.8349609375,
+    "pct_change": -0.1960018382352941,
     "news": {
       "count": 12,
       "score": 0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "【即時新聞】台積電隨台股大漲強彈，盤中零股成交量突破161萬股！ - CMoney投資網誌",
+          "title": "快訊／台股挑戰40K！漲483點至38921點　台積電漲30元 - ETtoday財經雲",
           "score": 1
+        },
+        {
+          "title": "傳輝達找台積電做3D DRAM 護國神山曾設「15%」紅線 - Yahoo新聞",
+          "score": 0
         },
         {
           "title": "應客戶要求出手台積電創「記憶體代工」新模式技術藍圖揭內幕大曝光- 日報 - 工商時報",
           "score": 0
         },
         {
-          "title": "馬斯克、輝達接連找上門！台積電還能不碰記憶體？專家：不進 Terafab，三星就會進去 - 未來商務",
-          "score": 0
-        },
-        {
-          "title": "輝達開口！台積電開始評估3D DRAM - 鉅亨號",
+          "title": "馬斯克、輝達接連敲門！台積電開闢記憶體新戰場「力積電、華邦電迎轉單紅利」另3檔恐成最大苦主- 上市櫃 - 旺得富理財網",
           "score": 0
         }
       ]
@@ -68,9 +68,9 @@
     "name": "鴻海",
     "market": "tw",
     "binance": "",
-    "last_close": 228.0,
-    "predicted": 219.70846557617188,
-    "pct_change": -3.6366379051877744,
+    "last_close": 222.5,
+    "predicted": 214.16107177734375,
+    "pct_change": -3.747832909058989,
     "news": {
       "count": 12,
       "score": 0.083,
@@ -81,15 +81,15 @@
           "score": 1
         },
         {
-          "title": "鴻海首度前進CES 展出AI與電動車垂直整合技術 - 鉅亨網",
+          "title": "成立52年來首次！鴻海揮軍CES 兩大展位秀AI+電動車 - Yahoo新聞",
           "score": 0
         },
         {
-          "title": "鴻海成立52年首度參加CES 2027，雙展位展示AI與電動車整合能力-財經焦點情報站 - CMoney投資網誌",
+          "title": "AI股3檔捲風波！智邦殺6%一度翻紅　鴻海力守220元 - ETtoday財經雲",
           "score": 0
         },
         {
-          "title": "成立52年來首次！鴻海揮軍CES 兩大展位秀AI+電動車 | 太報 - LINE TODAY",
+          "title": "鴻海子公司爆發集體內鬼案，半年內高達百片 NVIDIA 晶片消失、損失高達 6000 萬 - T客邦",
           "score": 0
         }
       ]
@@ -100,9 +100,9 @@
     "name": "聯發科",
     "market": "tw",
     "binance": "",
-    "last_close": 3830.0,
-    "predicted": 3520.76904296875,
-    "pct_change": -8.073915327186684,
+    "last_close": 3630.0,
+    "predicted": 3479.807373046875,
+    "pct_change": -4.137537932592975,
     "news": {
       "count": 12,
       "score": 0.25,
@@ -113,16 +113,16 @@
           "score": 1
         },
         {
-          "title": "0056竟踢掉漲169%的聯發科！專家點「轉抱低基期股」：守配息的代價| 存股族愛ETF | 股市 - udn",
-          "score": 1
+          "title": "聯發科、廣達領軍狂募276億美元！台股重挫＋限空令夾擊，台灣科技業2027恐迎籌資轉折| 數位時代 - LINE TODAY",
+          "score": -1
         },
         {
-          "title": "野村看好聯發科卻砍目標價800元背後原因跟TPU出貨有關- 證券 - 工商時報",
-          "score": 1
+          "title": "聯發科、廣達領軍狂募276億美元！台股重挫＋限空令夾擊，台灣科技業2027恐迎籌資轉折 - 數位時代",
+          "score": -1
         },
         {
-          "title": "美股周五收紅 台積電.聯發科貢獻漲點 台股上漲千點重新登月 - Yahoo股市",
-          "score": 0
+          "title": "耶誕行情大漲快1000點 鴻海、廣達、台達電、聯發科 今天能追嗎? - 鉅亨網",
+          "score": 1
         }
       ]
     }
@@ -132,14 +132,18 @@
     "name": "輝達",
     "market": "us",
     "binance": "",
-    "last_close": 141.22000122070312,
-    "predicted": 130.4235076904297,
-    "pct_change": -7.645158927169484,
+    "last_close": 141.85000610351562,
+    "predicted": 134.59695434570312,
+    "pct_change": -5.113183958920351,
     "news": {
       "count": 12,
-      "score": -0.083,
+      "score": 0.0,
       "label": "中性 ⚪",
       "samples": [
+        {
+          "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day - Yahoo Finance",
+          "score": 1
+        },
         {
           "title": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News",
           "score": -1
@@ -149,11 +153,7 @@
           "score": 0
         },
         {
-          "title": "US Senate passes export-control bill amid Nvidia concerns - The Guardian",
-          "score": 0
-        },
-        {
-          "title": "Nvidia customer Megaspeed could face further action in Singapore - CNBC",
+          "title": "Prediction: A $20,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2028 - The Motley Fool",
           "score": 0
         }
       ]
@@ -164,29 +164,29 @@
     "name": "特斯拉",
     "market": "us",
     "binance": "",
-    "last_close": 393.3299865722656,
-    "predicted": 372.4028625488281,
-    "pct_change": -5.320500530816409,
+    "last_close": 393.8999938964844,
+    "predicted": 378.1773986816406,
+    "pct_change": -3.9915195375645514,
     "news": {
       "count": 12,
-      "score": -0.083,
-      "label": "中性 ⚪",
+      "score": -0.333,
+      "label": "偏空 🔴",
       "samples": [
+        {
+          "title": "Tesla doors trapped father, son in deadly fire, lawsuit says - AL.com",
+          "score": -1
+        },
         {
           "title": "Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn’t Open, Lawsuit Alleges - People.com",
           "score": -1
         },
         {
-          "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers - WSJ",
-          "score": 0
+          "title": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: “Why couldn’t they get out?” - The Mary Sue",
+          "score": -1
         },
         {
-          "title": "Giga Berlin Cybercab Hall: €3B for 1M Units a Year - shattered.io",
-          "score": 0
-        },
-        {
-          "title": "California Highway Patrol officer, 23, killed after Tesla strikes him on highway - San Francisco Chronicle",
-          "score": 0
+          "title": "1 dead after San Joaquin County Crash involving Tesla, 2 big rigs - KCRA",
+          "score": -1
         }
       ]
     }
@@ -196,28 +196,28 @@
     "name": "超微",
     "market": "us",
     "binance": "",
-    "last_close": 512.8400268554688,
-    "predicted": 466.4562072753906,
-    "pct_change": -9.044500653446509,
+    "last_close": 500.6199951171875,
+    "predicted": 469.50531005859375,
+    "pct_change": -6.215230186982499,
     "news": {
       "count": 12,
-      "score": 0.417,
+      "score": 0.333,
       "label": "偏多 🟢",
       "samples": [
+        {
+          "title": "Cathie Wood's ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge - 24/7 Wall St.",
+          "score": 1
+        },
         {
           "title": "Donald Trump Just Sent AMD Stock Up 9% With One Reported Comment to Xi Jinping. Why You Shouldn’t Chase the Rally Yet. - Barchart.com",
           "score": 1
         },
         {
-          "title": "AMD Stock $513: Week Ahead After a 23% Three-Day Rally - FinanceFeeds",
+          "title": "AMD Soars 9% as Wells Fargo Names It a Top Chip Pick for 2027 - TIKR.com",
           "score": 1
         },
         {
-          "title": "AMD Stock Pulls Back After 22% Two-Day Surge: What's Going On? - Benzinga",
-          "score": 1
-        },
-        {
-          "title": "AMD Could Be Headed for a Different Kind of Rally. Here’s What Investors Should Watch - 24/7 Wall St.",
+          "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth? - Yahoo Finance",
           "score": 1
         }
       ]
@@ -228,28 +228,28 @@
     "name": "比特幣",
     "market": "crypto",
     "binance": "BTCUSDT",
-    "last_close": 45349.2109375,
-    "predicted": 47351.7109375,
-    "pct_change": 4.415732839894024,
+    "last_close": 44791.921875,
+    "predicted": 47724.92578125,
+    "pct_change": 6.548064435446821,
     "news": {
       "count": 12,
-      "score": 0.0,
+      "score": -0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "未來十年，BKG想要扮演什麼角色？ - 鉅亨網",
-          "score": 0
+          "title": "貝萊德比特幣現貨ETF年跌47% 拉里·芬克穩定論受市場考驗 - PChome Online 新聞",
+          "score": -1
         },
         {
-          "title": "法國上市公司Capital B增持了3.88枚比特幣，使其持倉總量達到3,571枚比特幣。 - Moomoo",
-          "score": 0
+          "title": "盤中速報 - 比特幣現金大跌8.01%，報173.4美元 - 鉅亨網",
+          "score": -1
         },
         {
-          "title": "Coldcard遭駭5個月，流出比特幣73%仍未移動 估計受害者約1,560人 - BigGo 財經",
-          "score": 0
+          "title": "AI 驅動的加密威脅主導比特幣 2027 年展望 專業人士看好這項頂級加密貨幣未來走勢 - Business Insider Taiwan",
+          "score": 1
         },
         {
-          "title": "比特幣今年慘跌46% 2027年仍難擺脫低迷行情 - 頭條新聞 - 新聞 - MoneyDJ",
+          "title": "灰度：比特幣走向後量子安全分四步，開發者計劃2027年1月底前公佈完整規範 - 鉅亨網",
           "score": 0
         }
       ]
@@ -260,28 +260,28 @@
     "name": "以太幣",
     "market": "crypto",
     "binance": "ETHUSDT",
-    "last_close": 1495.260009765625,
-    "predicted": 1544.184326171875,
-    "pct_change": 3.2719604675255547,
+    "last_close": 1479.0400390625,
+    "predicted": 1538.72607421875,
+    "pct_change": 4.035457700934345,
     "news": {
       "count": 12,
-      "score": 0.083,
+      "score": -0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "比特幣跌破「4.57 萬美元」續走低，恐懼指數回升至 14 仍陷極度恐慌 - 動區動趨",
-          "score": 1
+          "title": "Tom Lee：Bitmine結束持續76周ETH買入，未實現賬面虧損110億美元 - 鉅亨網",
+          "score": -1
         },
         {
-          "title": "以太坊為抗量子升級讓路！一口氣擱置 23 項提案，現有錢包有望免轉移資產 - 鉅亨網",
+          "title": "加密貨幣分析師 Van de Poppe 點名六檔以太幣相關代幣，稱 UNI 是「簡單明瞭的交易」 - BigGo 財經",
           "score": 0
         },
         {
-          "title": "比特幣週末反彈再熄火！BTC ETF 單週失血逾 9 億美元，以太幣 ETF 終結 11 週撤資潮 - 鉅亨網",
+          "title": "Tom Lee 點名以太幣為加密貨幣新時代骨幹，比特幣未入列 - BigGo 財經",
           "score": 0
         },
         {
-          "title": "以太坊ICO巨鯨主地址與最新地址披露 - 鉅亨網",
+          "title": "以太幣盤中跌破1,500美元 ICO巨鯨拆分10萬枚、另一巨鯨逢低加碼 - 蕃新聞",
           "score": 0
         }
       ]
