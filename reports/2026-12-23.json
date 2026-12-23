@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 87.05000305175781,
+    "predicted": 88.82427978515625,
+    "pct_change": 2.0382270777675857,
+    "news": {
+      "count": 12,
+      "score": 0.25,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "無懼台股震盪 0050投資人數突破417萬再創新高 - 自由財經",
+          "score": 1
+        },
+        {
+          "title": "元大台灣50正2漲7%融資少9千張，個股融資卻多2.3萬張 - 玩股網",
+          "score": 1
+        },
+        {
+          "title": "完美解釋為何買0050！26年前專家看好百大股：聯電、華通都沒動、這檔下市| 股市要聞| 股市 - UDN",
+          "score": 1
+        },
+        {
+          "title": "0050 23年老班底出列！16檔屹立不搖 8檔離場後再回歸 - Newtalk新聞",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2065.0,
+    "predicted": 2146.24267578125,
+    "pct_change": 3.9342700136198547,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％ - 自由財經",
+          "score": -1
+        },
+        {
+          "title": "台積電2天跌掉130元！高盛最樂觀看5000元，阿斯匹靈為何示警「連2590元都難突破」？3大隱憂曝光| 下班經濟學| 財經 - 風傳媒",
+          "score": 1
+        },
+        {
+          "title": "應客戶要求出手台積電創「記憶體代工」新模式技術藍圖揭內幕大曝光- 日報 - 工商時報",
+          "score": 0
+        },
+        {
+          "title": "台股一路向南！台積電跌80元、1432家翻車 指數收跌1396點 - 自由財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 219.5,
+    "predicted": 219.72703552246094,
+    "pct_change": 0.10343303984552961,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "SK Networks收購FSK L&S 鴻海子公司出清持股獲利6.4億元 - 鉅亨網",
+          "score": 1
+        },
+        {
+          "title": "鴻海估包辦八成以上輝達機櫃增產，OpenAI 買家借錢卻變難 - 鏈新聞 ABMedia",
+          "score": 0
+        },
+        {
+          "title": "鴻海、廣宇攜手川崎重工設立AI機器人公司 鴻海集團將握51%股份 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "鴻海電動車 Model A+ 爆抄襲爭議！遭印度 Tata 控侵權 法院下令暫停銷售 - 自由電子報汽車頻道",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3510.0,
+    "predicted": 3664.1708984375,
+    "pct_change": 4.392333288817664,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "昨天追高今1張最慘虧掉40萬元！聯發科盤中跌逾6% 分析師：別接刀 - Yahoo股市",
+          "score": -1
+        },
+        {
+          "title": "野村看好聯發科卻砍目標價800元背後原因跟TPU出貨有關- 證券 - 工商時報",
+          "score": 1
+        },
+        {
+          "title": "台灣25大國際品牌揭曉！聯發科躍居第2、創見成長38%冠全台 威剛品牌價值創近10年新高 - 鏡週刊Mirror Media",
+          "score": 1
+        },
+        {
+          "title": "力積電、聯發科等業績撐腰股 擔綱領跑健將 | 市場焦點 | 證券 - 經濟日報",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 141.44000244140625,
+    "predicted": 132.3162078857422,
+    "pct_change": -6.45064649192419,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight - CNBC",
+          "score": -1
+        },
+        {
+          "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
+          "score": -1
+        },
+        {
+          "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+          "score": 1
+        },
+        {
+          "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 391.5400085449219,
+    "predicted": 382.83050537109375,
+    "pct_change": -2.2244222770988866,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash - Fox Business",
+          "score": -1
+        },
+        {
+          "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) - The Motley Fool",
+          "score": 1
+        },
+        {
+          "title": "Tesla driver dies after being wedged under semi-truck in crash near Lodi - FOX40",
+          "score": -1
+        },
+        {
+          "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash - FOX 32 Chicago",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 504.94000244140625,
+    "predicted": 478.8442687988281,
+    "pct_change": -5.168086013467769,
+    "news": {
+      "count": 12,
+      "score": -0.25,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales - Yahoo Finance",
+          "score": -1
+        },
+        {
+          "title": "Cathie Wood's ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge - 24/7 Wall St.",
+          "score": 1
+        },
+        {
+          "title": "Advanced Micro Devices declines 7% as tech stocks lose ground (AMD) - Seeking Alpha",
+          "score": -1
+        },
+        {
+          "title": "AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts - Yahoo Finance",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 47259.8515625,
+    "predicted": 49089.31640625,
+    "pct_change": 3.8710761529383504,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Anthropic發布抗量子運算研究報告　比特幣一度突破162萬 - ETtoday財經雲",
+          "score": 1
+        },
+        {
+          "title": "比特幣單季重挫46%，4年多來最慘！量子電腦威脅浮現，資金撤退再添一記重擊 | 林彥呈 | 財經 - 風傳媒",
+          "score": -1
+        },
+        {
+          "title": "Coinbase執行長宣告「投機時代結束」 引爆加密產業論戰 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "Upbit 開通韓元、BTC、USDT 三市場，DIA 單日漲幅衝破 190% - BigGo 財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1520.949951171875,
+    "predicted": 1564.2734375,
+    "pct_change": 2.8484491744613116,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "名義價值合計約105.6億美元，Deribit比特幣和以太坊期權將於12月25日到期 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "Bitmine Immersion Technologies (BMNR) 宣佈乙太幣 (ETH) 持倉量達 611.6 萬枚，加密貨幣以及現金與有價證券總持倉價值達 98 億美元 - 經濟日報",
+          "score": 0
+        },
+        {
+          "title": "以太幣ETF連3日淨流入約1.19億美元 貝萊德ETHA吸金、比特幣ETF續失血 - 蕃新聞",
+          "score": 0
+        },
+        {
+          "title": "比特幣強彈收復「4.95 萬美元」，以太坊站回 1,585 鎂！恐懼指數 10 續陷極度恐慌 - 動區動趨",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
