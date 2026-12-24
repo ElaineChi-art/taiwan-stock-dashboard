@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 89.25,
+    "predicted": 92.63619995117188,
+    "pct_change": 3.794061569940476,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "台股反攻投資熱度不減 0050、00878等20檔台股ETF投資人數再飆新高 - UDN",
+          "score": 1
+        },
+        {
+          "title": "0050投資人數突破417萬人再創高 主動式ETF逾7成掉粉 - 鉅亨網",
+          "score": 1
+        },
+        {
+          "title": "0050成抄底蓄水池！越跌越買 下半年淨申購衝6165億、受益人破417.3萬 - UDN",
+          "score": 0
+        },
+        {
+          "title": "一張只要3.5萬！006208分割狠甩0050？專家用披薩比喻：這類人完全沒差 - 三立新聞",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2120.0,
+    "predicted": 2112.406494140625,
+    "pct_change": -0.3581842386497642,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "台積電綠電跳票警報！2030年期限逼近，TSMC需求暴增至8倍，光電業者「2年後的電都賣光了」...缺口怎麼補？ - 今周刊",
+          "score": 0
+        },
+        {
+          "title": "台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 產業 - 工商時報",
+          "score": 0
+        },
+        {
+          "title": "女股神伍德加碼台積電 單日砸3億買進約2.6萬股 - 自由時報",
+          "score": 0
+        },
+        {
+          "title": "【Hot台股】台積電漲75元強撐台股 網喊「國安不要只會拉台積啊」分析師：拉回再找買點 - Yahoo股市",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 225.0,
+    "predicted": 223.56982421875,
+    "pct_change": -0.6356336805555555,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "AI利空多到怕？鴻海、廣達、緯創…3檔老AI還有肉嗎？官股法人喊撿便宜曝最新目標價- 上市櫃 - 旺得富理財網",
+          "score": -1
+        },
+        {
+          "title": "美國祭晶片新法！阮慕驊點名鴻海、廣達 示警台廠恐面臨1衝擊 - Yahoo新聞",
+          "score": -1
+        },
+        {
+          "title": "鴻海電動車 Model A+ 爆抄襲爭議！遭印度 Tata 控侵權 法院下令暫停銷售 - 自由電子報汽車頻道",
+          "score": 0
+        },
+        {
+          "title": "為降低對美順差、墨西哥點名鴻海、緯創、緯穎3台廠？彭博：修改報關方式減輕壓力| 李靖棠| 新聞 - 風傳媒",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3515.0,
+    "predicted": 3725.123046875,
+    "pct_change": 5.977896070412518,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "野村看好聯發科卻砍目標價800元背後原因跟TPU出貨有關- 證券 - 工商時報",
+          "score": 1
+        },
+        {
+          "title": "台股年前能有行情？台積電聯發科、台達電欣興…14檔甜甜價浮現！名家喊話不該全然錯過：也別過度樂觀 - 今周刊",
+          "score": 1
+        },
+        {
+          "title": "皇翔這次賠大了！賣「這2檔」認賠3.08億...又公告砸3.21億買聯發科 達人揭選股警訊 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "聯發科明年有望發公司債 後續再評估永續債 - 自由財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 140.80999755859375,
+    "predicted": 136.72642517089844,
+    "pct_change": -2.90005856011471,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Could Nvidia Stock Really Fall to $62 a Share? - Yahoo Finance",
+          "score": -1
+        },
+        {
+          "title": "How Jensen Huang’s Affair Magnified the Battle for Nvidia’s A.I. Chips - The New York Times",
+          "score": 0
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world' - Yahoo Finance",
+          "score": 0
+        },
+        {
+          "title": "‘Strange organization’: How Nvidia’s unorthodox corporate structure supercharged and nearly broke it - CNN",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 394.0199890136719,
+    "predicted": 388.51422119140625,
+    "pct_change": -1.3973321089744468,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash - FOX 32 Chicago",
+          "score": -1
+        },
+        {
+          "title": "Used Cybertruck prices jump as Tesla prepares to end production - CBS News",
+          "score": 1
+        },
+        {
+          "title": "Subaru tops best car brands for 2027. Tesla makes a big leap - USA Today",
+          "score": 1
+        },
+        {
+          "title": "Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn’t Open, Lawsuit Alleges - People.com",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 487.6199951171875,
+    "predicted": 490.3349914550781,
+    "pct_change": 0.5567852764606468,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "AMD Stock Is Heading to $648 as Data Center Growth Accelerates - Barchart.com",
+          "score": 1
+        },
+        {
+          "title": "Advanced Micro Devices declines 7% as tech stocks lose ground (AMD) - Seeking Alpha",
+          "score": -1
+        },
+        {
+          "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Jumps 2.5% After Analyst Upgrade - MarketBeat",
+          "score": 1
+        },
+        {
+          "title": "AMD Could Win Big Even if It Never Becomes the Next Nvidia - Yahoo Finance",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 48005.76953125,
+    "predicted": 49138.92578125,
+    "pct_change": 2.360458463773519,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "比特幣首見連兩年下跌 「四年週期」面臨考驗 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+          "score": -1
+        },
+        {
+          "title": "180 萬枚比特幣大遷徙！量子曝險占比創歷史新低，3 個月後恐只剩中本聰與遺失幣？ - 區塊客",
+          "score": -1
+        },
+        {
+          "title": "日韓股市集體收漲，韓國綜指收漲0.44% - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "阿聯酋長急拋川普家族幣股權，比特幣想換抗量子新鎖卻難拍板，1月見真章 - TNL The News Lens 關鍵評論網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1564.550048828125,
+    "predicted": 1557.0814208984375,
+    "pct_change": -0.47736586856276225,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "創歷史新高，以太坊流通供應量2026年以來增加近100萬枚ETH - 鉅亨網",
+          "score": 1
+        },
+        {
+          "title": "比特幣走低至「4.7 萬鎂」，美股大漲背離！恐懼指數回升至 13 仍陷極度恐慌 - 動區動趨",
+          "score": 1
+        },
+        {
+          "title": "美國以太幣現貨ETF連兩日淨流出，BlackRock的ETHA單日失血4,620萬美元 - BigGo 財經",
+          "score": 0
+        },
+        {
+          "title": "開放比特幣和以太坊交易，俄羅斯聯邦儲蓄銀行安卓端及網頁版支持盧布買賣 - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
