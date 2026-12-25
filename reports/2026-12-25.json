@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 87.05000305175781,
+    "predicted": 91.5621109008789,
+    "pct_change": 5.183351741456349,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "怪老子股票只剩0050、8成全押債券！00720B、00725B、00679B…這檔100萬試算賠13萬「靠領息也快回本」：複利的力量 - 旺得富理財網",
+          "score": -1
+        },
+        {
+          "title": "ETF規模前10大排行榜出爐！0050突破2.4兆元穩居市場第一，主動式ETF有2檔強勢擠進榜！ - JUKSY 街星",
+          "score": 1
+        },
+        {
+          "title": "台股重挫散戶瘋撿便宜！「這檔」盤中零股狂掃逾906萬股 - 經濟日報",
+          "score": -1
+        },
+        {
+          "title": "0050 元大台灣50 - 0050太多台積電？改買有上限的ETF，這次大跌反而跌更多- 股市爆料同學會 - CMoney",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2120.0,
+    "predicted": 2142.933349609375,
+    "pct_change": 1.0817617740271226,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低 - 自由財經",
+          "score": -1
+        },
+        {
+          "title": "台股開高一度大漲近720點！台積電領軍五大權值股 挑戰重返3.8萬關 - 經濟日報",
+          "score": 1
+        },
+        {
+          "title": "台積電綠電跳票警報！2030年期限逼近，TSMC需求暴增至8倍，光電業者「2年後的電都賣光了」...缺口怎麼補？ - 今周刊",
+          "score": 0
+        },
+        {
+          "title": "阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩 - Yahoo股市",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 225.0,
+    "predicted": 223.54676818847656,
+    "pct_change": -0.6458808051215278,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "高盛揭量子運算四大共識 看好鴻海、信驊 - UDN",
+          "score": 1
+        },
+        {
+          "title": "AI利空多到怕？鴻海、廣達、緯創…3檔老AI還有肉嗎？官股法人喊撿便宜曝最新目標價- 上市櫃 - 旺得富理財網",
+          "score": -1
+        },
+        {
+          "title": "高盛揭量子運算四大共識 看好鴻海、信驊 - 經濟日報",
+          "score": 1
+        },
+        {
+          "title": "獨家／高雄「鴻海」眼鏡行被逼改名 127家同名店 好挫！ - 東森新聞",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3515.0,
+    "predicted": 3645.966796875,
+    "pct_change": 3.725940167140825,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "台股年前能有行情？台積電聯發科、台達電欣興…14檔甜甜價浮現！名家喊話不該全然錯過：也別過度樂觀 - 今周刊",
+          "score": 1
+        },
+        {
+          "title": "皇翔這次賠大了！賣「這2檔」認賠3.08億...又公告砸3.21億買聯發科 達人揭選股警訊 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "買營建股變「開代操帳戶」？皇翔賣聯發科、國巨認賠3.08億 吃掉前三季淨利近3成！達人揭選股1關鍵指標：賺再多也不碰 - 旺得富理財網",
+          "score": 0
+        },
+        {
+          "title": "皇翔變大韭菜？賣國巨、聯發科認賠3億 達人示警：千萬別碰 - TVBS新聞",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 141.8300018310547,
+    "predicted": 137.9832305908203,
+    "pct_change": -2.712240845076332,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling - The New York Times",
+          "score": 0
+        },
+        {
+          "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup - Tom's Hardware",
+          "score": 0
+        },
+        {
+          "title": "Nvidia AI GPUs blocked from China are showing up on the resale market, with whole servers listed as \"ready to ship\" - TechSpot",
+          "score": 0
+        },
+        {
+          "title": "Whitehouse presses Nvidia over tax breaks for foreign chip sales - Politico",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 393.5199890136719,
+    "predicted": 390.27545166015625,
+    "pct_change": -0.8244911171216011,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash - Fox Business",
+          "score": -1
+        },
+        {
+          "title": "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+          "score": 1
+        },
+        {
+          "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors - Yahoo Finance",
+          "score": 0
+        },
+        {
+          "title": "Should You Pay $400 for a Share of Tesla Before 2027? - The Motley Fool",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 481.1000061035156,
+    "predicted": 490.41998291015625,
+    "pct_change": 1.9372223422161623,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning - TheStreet",
+          "score": -1
+        },
+        {
+          "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Falls 1.7% - Time to Sell? - MarketBeat",
+          "score": -1
+        },
+        {
+          "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - The Motley Fool",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 49992.25,
+    "predicted": 49960.66796875,
+    "pct_change": -0.06317385444743935,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "$比特幣 (BTC.CC)$ 回升突破5萬美元，現報價50098美元，24小時升幅4.87%。 - 富途牛牛",
+          "score": 1
+        },
+        {
+          "title": "比特幣首見連兩年下跌 「四年週期」面臨考驗 - TechNews 科技新報",
+          "score": -1
+        },
+        {
+          "title": "比特幣重返 5 萬美元，百億期權結算前創逾兩週新高 - 動區動趨",
+          "score": 1
+        },
+        {
+          "title": "比特幣首見連兩年下跌 「四年週期」面臨考驗 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1593.8299560546875,
+    "predicted": 1616.169189453125,
+    "pct_change": 1.4016070731745611,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "昨日比特幣ETF淨流入2.817億美元，以太坊ETF淨流入3640萬美元 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "以太坊質押整合量超車退場隊列20% 逾152萬枚ETH排隊合併 - Yahoo股市",
+          "score": 0
+        },
+        {
+          "title": "以太幣抗量子升級定調PQ Orbit 1月26日Glamsterdam將暫停投票罰沒 - 蕃新聞",
+          "score": 0
+        },
+        {
+          "title": "俄羅斯最大銀行 Sberbank 開放盧布買賣比特幣、以太坊 - 動區動趨",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
