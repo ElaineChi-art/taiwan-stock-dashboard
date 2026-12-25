@@ -4,29 +4,29 @@
     "name": "元大台灣50",
     "market": "tw",
     "binance": "",
-    "last_close": 87.05000305175781,
-    "predicted": 91.5621109008789,
-    "pct_change": 5.183351741456349,
+    "last_close": 89.25,
+    "predicted": 91.01997375488281,
+    "pct_change": 1.9831638710171569,
     "news": {
       "count": 12,
-      "score": -0.167,
-      "label": "偏空 🔴",
+      "score": 0.0,
+      "label": "中性 ⚪",
       "samples": [
         {
-          "title": "怪老子股票只剩0050、8成全押債券！00720B、00725B、00679B…這檔100萬試算賠13萬「靠領息也快回本」：複利的力量 - 旺得富理財網",
-          "score": -1
+          "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+          "score": 0
         },
         {
-          "title": "ETF規模前10大排行榜出爐！0050突破2.4兆元穩居市場第一，主動式ETF有2檔強勢擠進榜！ - JUKSY 街星",
-          "score": 1
+          "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、0056 元大高股息、009816 凱基台灣TOP50、00981A 主動統一台股增長(1223)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "score": 0
         },
         {
-          "title": "台股重挫散戶瘋撿便宜！「這檔」盤中零股狂掃逾906萬股 - 經濟日報",
-          "score": -1
+          "title": "0050 元大台灣50 - 漫畫：《波動中的機率獵人》番外篇：阿炮all in 0050 - 股市爆料同學會 - CMoney",
+          "score": 0
         },
         {
-          "title": "0050 元大台灣50 - 0050太多台積電？改買有上限的ETF，這次大跌反而跌更多- 股市爆料同學會 - CMoney",
-          "score": -1
+          "title": "【ETF籌碼日報】官股大賣0050，自營商買超0050達12億-ETF存股計畫 - CMoney投資網誌",
+          "score": 0
         }
       ]
     }
@@ -37,27 +37,27 @@
     "market": "tw",
     "binance": "",
     "last_close": 2120.0,
-    "predicted": 2142.933349609375,
-    "pct_change": 1.0817617740271226,
+    "predicted": 2110.2470703125,
+    "pct_change": -0.4600438531839623,
     "news": {
       "count": 12,
       "score": 0.0,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低 - 自由財經",
-          "score": -1
-        },
-        {
-          "title": "台股開高一度大漲近720點！台積電領軍五大權值股 挑戰重返3.8萬關 - 經濟日報",
-          "score": 1
-        },
-        {
-          "title": "台積電綠電跳票警報！2030年期限逼近，TSMC需求暴增至8倍，光電業者「2年後的電都賣光了」...缺口怎麼補？ - 今周刊",
+          "title": "女股神伍德加碼台積電 單日砸3億買進約2.6萬股 - 自由財經",
           "score": 0
         },
         {
-          "title": "阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩 - Yahoo股市",
+          "title": "台積電鳳凰城廠效應南擴，10 家供應商布局 1.5 小時車程外 - TechNews 科技新報",
+          "score": 0
+        },
+        {
+          "title": "退休身家近百億！台積電前財務長「手握4644張股票」 驚人近況曝光 - Yahoo新聞",
+          "score": 0
+        },
+        {
+          "title": "擁4644張台積電身價近百億！前財務長何麗梅退休「人生下一步曝光」 - 自由娛樂",
           "score": 0
         }
       ]
@@ -69,11 +69,11 @@
     "market": "tw",
     "binance": "",
     "last_close": 225.0,
-    "predicted": 223.54676818847656,
-    "pct_change": -0.6458808051215278,
+    "predicted": 219.4197998046875,
+    "pct_change": -2.4800889756944446,
     "news": {
       "count": 12,
-      "score": 0.083,
+      "score": 0.0,
       "label": "中性 ⚪",
       "samples": [
         {
@@ -85,12 +85,12 @@
           "score": -1
         },
         {
-          "title": "高盛揭量子運算四大共識 看好鴻海、信驊 - 經濟日報",
-          "score": 1
+          "title": "美國祭晶片新法！阮慕驊點名鴻海、廣達 示警台廠恐面臨1衝擊 - Yahoo新聞",
+          "score": -1
         },
         {
-          "title": "獨家／高雄「鴻海」眼鏡行被逼改名 127家同名店 好挫！ - 東森新聞",
-          "score": 0
+          "title": "OpenAI建轉型學院 鴻海受惠 - 經濟日報",
+          "score": 1
         }
       ]
     }
@@ -101,8 +101,8 @@
     "market": "tw",
     "binance": "",
     "last_close": 3515.0,
-    "predicted": 3645.966796875,
-    "pct_change": 3.725940167140825,
+    "predicted": 3561.34765625,
+    "pct_change": 1.3185677453769558,
     "news": {
       "count": 12,
       "score": 0.083,
@@ -113,15 +113,15 @@
           "score": 1
         },
         {
+          "title": "低軌衛星續揚！「這千金股」飆漲停帶華通衝8%、昇達科攻6% 台光電、金像電、聯發科漲3% - Yahoo股市",
+          "score": 1
+        },
+        {
+          "title": "ASIC全員重挫！聯發科大跌5.5%狂炸181億元 世芯、創意同步跌停噴逾110億元 - Yahoo股市",
+          "score": -1
+        },
+        {
           "title": "皇翔這次賠大了！賣「這2檔」認賠3.08億...又公告砸3.21億買聯發科 達人揭選股警訊 - Yahoo股市",
-          "score": 0
-        },
-        {
-          "title": "買營建股變「開代操帳戶」？皇翔賣聯發科、國巨認賠3.08億 吃掉前三季淨利近3成！達人揭選股1關鍵指標：賺再多也不碰 - 旺得富理財網",
-          "score": 0
-        },
-        {
-          "title": "皇翔變大韭菜？賣國巨、聯發科認賠3億 達人示警：千萬別碰 - TVBS新聞",
           "score": 0
         }
       ]
@@ -133,27 +133,27 @@
     "market": "us",
     "binance": "",
     "last_close": 141.8300018310547,
-    "predicted": 137.9832305908203,
-    "pct_change": -2.712240845076332,
+    "predicted": 138.34164428710938,
+    "pct_change": -2.4595343008601103,
     "news": {
       "count": 12,
-      "score": 0.0,
+      "score": 0.083,
       "label": "中性 ⚪",
       "samples": [
+        {
+          "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - Yahoo Finance",
+          "score": 1
+        },
         {
           "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling - The New York Times",
           "score": 0
         },
         {
-          "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup - Tom's Hardware",
+          "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking - Yahoo Finance",
           "score": 0
         },
         {
-          "title": "Nvidia AI GPUs blocked from China are showing up on the resale market, with whole servers listed as \"ready to ship\" - TechSpot",
-          "score": 0
-        },
-        {
-          "title": "Whitehouse presses Nvidia over tax breaks for foreign chip sales - Politico",
+          "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan - Yahoo Finance",
           "score": 0
         }
       ]
@@ -165,11 +165,11 @@
     "market": "us",
     "binance": "",
     "last_close": 393.5199890136719,
-    "predicted": 390.27545166015625,
-    "pct_change": -0.8244911171216011,
+    "predicted": 399.86480712890625,
+    "pct_change": 1.6123242255462504,
     "news": {
       "count": 12,
-      "score": 0.0,
+      "score": -0.083,
       "label": "中性 ⚪",
       "samples": [
         {
@@ -177,15 +177,15 @@
           "score": -1
         },
         {
-          "title": "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+          "title": "Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit - IPM Newsroom",
+          "score": -1
+        },
+        {
+          "title": "Tesla FSD V14.3.6 Pulls Off a High-Speed Evasive Maneuver on Camera - BASENOR",
           "score": 1
         },
         {
-          "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors - Yahoo Finance",
-          "score": 0
-        },
-        {
-          "title": "Should You Pay $400 for a Share of Tesla Before 2027? - The Motley Fool",
+          "title": "4 New Tesla Models Making Their Debut In 2027 - Engadget",
           "score": 0
         }
       ]
@@ -197,15 +197,19 @@
     "market": "us",
     "binance": "",
     "last_close": 481.1000061035156,
-    "predicted": 490.41998291015625,
-    "pct_change": 1.9372223422161623,
+    "predicted": 473.41925048828125,
+    "pct_change": -1.5964987565561888,
     "news": {
       "count": 12,
-      "score": 0.0,
-      "label": "中性 ⚪",
+      "score": 0.333,
+      "label": "偏多 🟢",
       "samples": [
         {
-          "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - Yahoo Finance",
+          "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - The Globe and Mail",
           "score": 1
         },
         {
@@ -213,11 +217,7 @@
           "score": -1
         },
         {
-          "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Falls 1.7% - Time to Sell? - MarketBeat",
-          "score": -1
-        },
-        {
-          "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - The Motley Fool",
+          "title": "AMD Stock $481: Chip-Bill Week Erases a Third of the Rally - FinanceFeeds",
           "score": 1
         }
       ]
@@ -228,16 +228,20 @@
     "name": "比特幣",
     "market": "crypto",
     "binance": "BTCUSDT",
-    "last_close": 49992.25,
-    "predicted": 49960.66796875,
-    "pct_change": -0.06317385444743935,
+    "last_close": 49385.94921875,
+    "predicted": 49385.56640625,
+    "pct_change": -0.0007751445624834936,
     "news": {
       "count": 12,
-      "score": 0.0,
+      "score": 0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "$比特幣 (BTC.CC)$ 回升突破5萬美元，現報價50098美元，24小時升幅4.87%。 - 富途牛牛",
+          "title": "幣圈聖誕節大反攻！比特幣24小時漲逾4%攻上5萬美元 隱私幣Zcash狂飆逾12% - Yahoo股市",
+          "score": 1
+        },
+        {
+          "title": "投資機構預測2027年比特幣將回升 但對目標價及反彈過程看法分歧 - 經濟日報",
           "score": 1
         },
         {
@@ -245,12 +249,8 @@
           "score": -1
         },
         {
-          "title": "比特幣重返 5 萬美元，百億期權結算前創逾兩週新高 - 動區動趨",
-          "score": 1
-        },
-        {
-          "title": "比特幣首見連兩年下跌 「四年週期」面臨考驗 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-          "score": -1
+          "title": "BTC第二大做多者減持約2998萬美元多單，同步加倉做空約223萬美元ZEC - 鉅亨網",
+          "score": 0
         }
       ]
     }
@@ -260,16 +260,16 @@
     "name": "以太幣",
     "market": "crypto",
     "binance": "ETHUSDT",
-    "last_close": 1593.8299560546875,
-    "predicted": 1616.169189453125,
-    "pct_change": 1.4016070731745611,
+    "last_close": 1573.4000244140625,
+    "predicted": 1605.311767578125,
+    "pct_change": 2.0282027881591334,
     "news": {
       "count": 12,
       "score": 0.0,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "昨日比特幣ETF淨流入2.817億美元，以太坊ETF淨流入3640萬美元 - 鉅亨網",
+          "title": "兩小時內約1億美元鏈上資金買入ETH，推動ETH站上1600美元 - 鉅亨網",
           "score": 0
         },
         {
@@ -281,7 +281,7 @@
           "score": 0
         },
         {
-          "title": "俄羅斯最大銀行 Sberbank 開放盧布買賣比特幣、以太坊 - 動區動趨",
+          "title": "銀行抗量子升級提前到 2027 年，AI 讓密碼學風險提早 - 動區動趨",
           "score": 0
         }
       ]
