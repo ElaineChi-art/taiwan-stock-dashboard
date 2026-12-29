@@ -4,17 +4,17 @@
     "name": "元大台灣50",
     "market": "tw",
     "binance": "",
-    "last_close": 90.80000305175781,
-    "predicted": 91.02633666992188,
-    "pct_change": 0.24926609092187788,
+    "last_close": 88.8499984741211,
+    "predicted": 91.05308532714844,
+    "pct_change": 2.4795575586520986,
     "news": {
       "count": 12,
-      "score": -0.083,
+      "score": 0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "12/29 ETF 三大法人買賣超日榜｜合計買超最多00406A(主動中信台灣收益)、賣超最多00991A(主動復華未來50)-ETF股長 - CMoney投資網誌",
-          "score": -1
+          "title": "0050怎麼買最賺錢？專家曝「4策略結果」：資產差了1392萬 - 三立新聞",
+          "score": 1
         },
         {
           "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
@@ -25,7 +25,7 @@
           "score": 0
         },
         {
-          "title": "0050 元大台灣50 - 每天買入。1張不賣奇蹟自來！！ - 股市爆料同學會 - CMoney",
+          "title": "00631L 元大台灣50正2 - 等季線！ - 股市爆料同學會 - CMoney",
           "score": 0
         }
       ]
@@ -36,20 +36,16 @@
     "name": "台積電",
     "market": "tw",
     "binance": "",
-    "last_close": 2140.0,
-    "predicted": 2113.953857421875,
-    "pct_change": -1.2171094662675235,
+    "last_close": 2120.0,
+    "predicted": 2117.916259765625,
+    "pct_change": -0.09828963369693396,
     "news": {
       "count": 12,
-      "score": 0.167,
-      "label": "偏多 🟢",
+      "score": 0.083,
+      "label": "中性 ⚪",
       "samples": [
         {
           "title": "台積電先進製程明年再漲 業界看好未來四年「價格不是問題」 - 經濟日報",
-          "score": 1
-        },
-        {
-          "title": "【即時新聞】台積電29日領軍強勢反攻大漲逾千點，單日成交值高居全市場第一！ - CMoney投資網誌",
           "score": 1
         },
         {
@@ -57,7 +53,11 @@
           "score": 0
         },
         {
-          "title": "胡錫進：美國晶片管制法案 將迫使北京攻台奪取台積電 - 世界新聞網",
+          "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "傳台積電要漲價了！時間、漲幅曝光 - 自由財經",
           "score": 0
         }
       ]
@@ -68,18 +68,14 @@
     "name": "鴻海",
     "market": "tw",
     "binance": "",
-    "last_close": 229.0,
-    "predicted": 223.6489715576172,
-    "pct_change": -2.3366936429619267,
+    "last_close": 223.0,
+    "predicted": 224.10733032226562,
+    "pct_change": 0.49656068263032516,
     "news": {
       "count": 12,
-      "score": 0.167,
-      "label": "偏多 🟢",
+      "score": 0.083,
+      "label": "中性 ⚪",
       "samples": [
-        {
-          "title": "【即時新聞】鴻海盤中股價上漲5元報228元，台股大漲千點帶動權值股發威！ - CMoney投資網誌",
-          "score": 1
-        },
         {
           "title": "Vera Rubin「只租不賣」！鴻海、廣達、緯創何去何從…法人超詳解曝光：1類ODM逆勢利多 - FTNN 新聞網",
           "score": 1
@@ -89,7 +85,11 @@
           "score": 0
         },
         {
-          "title": "00929換股！16進16出　增台積電刪鴻海 - ETtoday財經雲",
+          "title": "東協財經／鴻海子公司加碼122億元布局越南電動車零件| 產經 - 中央社 CNA",
+          "score": 0
+        },
+        {
+          "title": "長期投資越南電動車零組件！鴻海新加坡子公司斥資3.7億美元取得當地公司股權| 中央社 | 新聞 - 風傳媒",
           "score": 0
         }
       ]
@@ -100,28 +100,28 @@
     "name": "聯發科",
     "market": "tw",
     "binance": "",
-    "last_close": 3675.0,
-    "predicted": 3636.064208984375,
-    "pct_change": -1.059477306547619,
+    "last_close": 3475.0,
+    "predicted": 3670.334228515625,
+    "pct_change": 5.621128878147482,
     "news": {
       "count": 12,
-      "score": 0.167,
-      "label": "偏多 🟢",
+      "score": 0.0,
+      "label": "中性 ⚪",
       "samples": [
-        {
-          "title": "台股終場上漲904點收復月線！台積電、聯發科同步收紅-財經焦點情報站 - CMoney投資網誌",
-          "score": 1
-        },
-        {
-          "title": "台股終場大漲904點收復3萬8！聯發科、台達電強漲逾5% - 壹蘋新聞網",
-          "score": 1
-        },
         {
           "title": "經濟部攜手聯發科等20大廠！搶攻1.7兆市場 矽光子市占拚50% - 三立新聞",
           "score": 0
         },
         {
-          "title": "聯發科 ASIC IC 市場挑戰博通，台積電與愛德萬成最大受惠者 - TechNews 科技新報",
+          "title": "最大韭菜？皇翔短短一周處分250張聯發科股票 損失近1億元 - Yahoo新聞",
+          "score": 0
+        },
+        {
+          "title": "2027年台股衝57K！12家投顧點名22檔抱股過年名單台積電、聯發科、大立光入列- 日報 - 工商時報",
+          "score": 0
+        },
+        {
+          "title": "台股早盤狂飆483點！加權指數守住3萬8 台積電衝上2155元、聯發科開高135元 - Yahoo股市",
           "score": 0
         }
       ]
@@ -132,28 +132,28 @@
     "name": "輝達",
     "market": "us",
     "binance": "",
-    "last_close": 141.85000610351562,
-    "predicted": 139.15049743652344,
-    "pct_change": -1.9030726477531554,
+    "last_close": 140.9499969482422,
+    "predicted": 143.12644958496094,
+    "pct_change": 1.5441310279119471,
     "news": {
       "count": 12,
       "score": -0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade - Seeking Alpha",
+          "title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again - TipRanks",
           "score": -1
         },
         {
-          "title": "Nvidia stock price in 2030: What a $1,000 investment could be worth - Yahoo Finance",
+          "title": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling - The Washington Post",
           "score": 0
         },
         {
-          "title": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72 in Kimi K3.1 Pro - Wccftech",
+          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case - The New York Times",
           "score": 0
         },
         {
-          "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of - Yahoo Finance",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds - CNBC",
           "score": 0
         }
       ]
@@ -164,28 +164,28 @@
     "name": "特斯拉",
     "market": "us",
     "binance": "",
-    "last_close": 385.8299865722656,
-    "predicted": 399.610107421875,
-    "pct_change": 3.571552582533232,
+    "last_close": 385.4700927734375,
+    "predicted": 388.3094787597656,
+    "pct_change": 0.736603445911689,
     "news": {
       "count": 12,
       "score": 0.083,
       "label": "中性 ⚪",
       "samples": [
         {
+          "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles - Reuters",
+          "score": -1
+        },
+        {
           "title": "Should You Buy Tesla Stock Before Earnings? - The Motley Fool",
           "score": 1
         },
         {
-          "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends. - The Motley Fool",
-          "score": -1
-        },
-        {
-          "title": "Wall Street Expects About 479,600 Tesla Deliveries. Here’s What It Would Take for a Record Year - Yahoo Finance",
+          "title": "‘Believe the Exponential,’ Says Elon Musk as Longtime Bear Whitney Tilson Turns Bullish on Tesla. The Stock Just Fell 3% Anyway - Yahoo Finance",
           "score": 1
         },
         {
-          "title": "Confessions of a Tesla FSD Addict Part 1: The Gateway - MotorTrend",
+          "title": "Here's What $10,000 in Tesla Could Be Worth by 2035 if Optimus Becomes Its Biggest Business - The Motley Fool",
           "score": 0
         }
       ]
@@ -196,16 +196,20 @@
     "name": "超微",
     "market": "us",
     "binance": "",
-    "last_close": 484.1300048828125,
-    "predicted": 502.4645690917969,
-    "pct_change": 3.7871158622821572,
+    "last_close": 479.1050109863281,
+    "predicted": 482.34747314453125,
+    "pct_change": 0.6767748372173993,
     "news": {
       "count": 12,
-      "score": -0.083,
+      "score": 0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? - The Motley Fool",
+          "title": "Is AMD Stock a Buy for 2027? - Yahoo Finance",
+          "score": 1
+        },
+        {
+          "title": "Is AMD Stock a Buy for 2027? - The Motley Fool",
           "score": 1
         },
         {
@@ -214,10 +218,6 @@
         },
         {
           "title": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal - TIKR.com",
-          "score": -1
-        },
-        {
-          "title": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained - Livemint",
           "score": -1
         }
       ]
@@ -228,28 +228,28 @@
     "name": "比特幣",
     "market": "crypto",
     "binance": "BTCUSDT",
-    "last_close": 48686.91015625,
-    "predicted": 51410.84375,
-    "pct_change": 5.594796599349046,
+    "last_close": 48121.87109375,
+    "predicted": 51199.01953125,
+    "pct_change": 6.394490421008705,
     "news": {
       "count": 12,
-      "score": -0.25,
-      "label": "偏空 🔴",
+      "score": 0.0,
+      "label": "中性 ⚪",
       "samples": [
         {
-          "title": "比特幣挖礦難度調降近6% 2026年恐創史上首次全年度下滑 - PChome Online 新聞",
+          "title": "黃金恐創 2013 年來最差表現 比特幣年跌逾 43% 吞連兩年敗績 - Yahoo股市",
           "score": -1
         },
         {
-          "title": "美軍突襲古巴衝擊市場 比特幣失守5萬美元跌破4.8萬關卡 - 蕃新聞",
-          "score": -1
+          "title": "Coinbase耶誕遭駭8,600萬美元 壓過單季本業獲利 比特幣首見「連兩年收黑」 - Yahoo新聞",
+          "score": 1
         },
         {
-          "title": "美軍空襲古巴！台指期夜盤急殺493點後收斂 黃金、比特幣也跌了 - 壹蘋新聞網",
-          "score": -1
+          "title": "Solv回應某用戶約50枚BTC無法贖回：已報案並調查內部資訊泄露及內外協同可能性，相關資產仍在原協議內 - 鉅亨網",
+          "score": 0
         },
         {
-          "title": "企業比特幣儲備策略現分歧 微策略持續加碼與同業清倉變現成對比 - Yahoo股市",
+          "title": "彭博策略師示警：比特幣、白銀與WTI原油明年仍恐承壓 - BigGo 財經",
           "score": 0
         }
       ]
@@ -260,28 +260,28 @@
     "name": "以太幣",
     "market": "crypto",
     "binance": "ETHUSDT",
-    "last_close": 1560.3199462890625,
-    "predicted": 1581.68212890625,
-    "pct_change": 1.3690898887752843,
+    "last_close": 1540.1800537109375,
+    "predicted": 1577.025634765625,
+    "pct_change": 2.3922904965501335,
     "news": {
       "count": 12,
-      "score": 0.0,
+      "score": 0.083,
       "label": "中性 ⚪",
       "samples": [
         {
-          "title": "昨日美國比特幣現貨ETF淨流入1.478億美元，以太坊現貨ETF淨流出970萬美元 - 鉅亨網",
+          "title": "黃立成認了加密貨幣慘賠超過11億！帳戶剩0.42美元 AI年代仍看好「以太幣」 - 蕃新聞",
+          "score": 1
+        },
+        {
+          "title": "數據：以太坊交易所餘額占比降至13%，較2020年約三分之一大幅下降 - 鉅亨網",
           "score": 0
         },
         {
-          "title": "以太坊鏈上GALA轉賬恢復正常，Gala Games將分階段恢復服務 - 鉅亨網",
+          "title": "累計損失680萬美元，Initia關停L1網路並將代幣與用戶資產遷移至以太坊 - 鉅亨網",
           "score": 0
         },
         {
-          "title": "以太幣質押龍頭Lido估損失421枚ETH 將要求遭駭節點商Launchnodes賠付 - 蕃新聞",
-          "score": 0
-        },
-        {
-          "title": "以太坊 ERC-8582 公開，銀行 KYC 變鏈上憑證 - 動區動趨",
+          "title": "Bitmine Immersion Technologies (BMNR) 宣佈以太幣 (ETH) 持倉量達 611.7 萬枚，加密貨幣及現金與有價證券總持倉價值達 101 億美元 - 經濟日報",
           "score": 0
         }
       ]
