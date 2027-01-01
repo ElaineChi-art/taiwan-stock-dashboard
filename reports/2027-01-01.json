@@ -1,0 +1,290 @@
+[
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "binance": "",
+    "last_close": 91.5,
+    "predicted": 90.96246337890625,
+    "pct_change": -0.5874717170423497,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "0050 元大台灣50 - 買超378.41億又加碼反向，月線能過關？ - 股市爆料同學會 - CMoney",
+          "score": 1
+        },
+        {
+          "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+          "score": 0
+        },
+        {
+          "title": "【零股排行榜】 盤中零股成交量TOP 20｜00406A 主動中信台灣收益、0050 元大台灣50、00919 群益台灣精選高息、0056 元大高股息、1303 南亞 (1231)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "score": 0
+        },
+        {
+          "title": "0050 元大台灣50 - 2026年投資回顧：我的兩張成績單- 股市爆料同學會 - CMoney",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2330.TW",
+    "name": "台積電",
+    "market": "tw",
+    "binance": "",
+    "last_close": 2150.0,
+    "predicted": 2124.550537109375,
+    "pct_change": -1.1836959484011629,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "看好台積電營收續揚！ 陳重銘揭「3大利多」：有望年增38% - 東森電視",
+          "score": 1
+        },
+        {
+          "title": "2027台股新局2／大摩喊台積電3,088元！兆豐老董嫌保守2大獲利底氣曝光| 財經 - 三立新聞",
+          "score": 1
+        },
+        {
+          "title": "台積電ADR月跌7% 年終溢價4.4% - 蕃新聞",
+          "score": -1
+        },
+        {
+          "title": "喜迎2027！台積電秀超萌羊咩咩賀新年 對日本喊出這句話 - 自由財經",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2317.TW",
+    "name": "鴻海",
+    "market": "tw",
+    "binance": "",
+    "last_close": 224.5,
+    "predicted": 225.7345428466797,
+    "pct_change": 0.5499077268060969,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "〈2026年封關〉鴻海漲逾3成後回落全年收跌 明年營運續戰新高 - 鉅亨網",
+          "score": 1
+        },
+        {
+          "title": "鴻海、緯創各擁利多- 日報 - 工商時報",
+          "score": 1
+        },
+        {
+          "title": "鴻海2026全年外資買超21萬張 三大法人同步青睞 - 自由財經",
+          "score": 0
+        },
+        {
+          "title": "鴻海、緯創跨足本土AI模型與服務市場 - TVBS新聞",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "2454.TW",
+    "name": "聯發科",
+    "market": "tw",
+    "binance": "",
+    "last_close": 3740.0,
+    "predicted": 3805.25,
+    "pct_change": 1.7446524064171125,
+    "news": {
+      "count": 12,
+      "score": 0.0,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "2026台股市值三強出爐！台積電增15.56兆　抱一張聯發科賺231萬 - ETtoday財經雲",
+          "score": 1
+        },
+        {
+          "title": "台股近4年飆漲近175％！杜金龍看5萬3卻揭AI股1隱憂 CES倒數、聯發科迎新戰場- 上市櫃 - 旺得富理財網",
+          "score": 1
+        },
+        {
+          "title": "台股今年最大韭菜？皇翔賣聯發科慘賠近1億、國巨又爆4億潛在虧損 - Yahoo股市",
+          "score": -1
+        },
+        {
+          "title": "賣聯發科損失近1億元買國巨恐賠4億元這檔營建股遭酸大韭菜- 證券 - 工商時報",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "name": "輝達",
+    "market": "us",
+    "binance": "",
+    "last_close": 134.85000610351562,
+    "predicted": 140.7042694091797,
+    "pct_change": 4.341314824390978,
+    "news": {
+      "count": 12,
+      "score": -0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang - The New York Times",
+          "score": -1
+        },
+        {
+          "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims - CBS News",
+          "score": -1
+        },
+        {
+          "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal - Financial Times",
+          "score": -1
+        },
+        {
+          "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers - Bloomberg",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "us",
+    "binance": "",
+    "last_close": 389.989990234375,
+    "predicted": 385.9693603515625,
+    "pct_change": -1.0309571997979214,
+    "news": {
+      "count": 12,
+      "score": -0.167,
+      "label": "偏空 🔴",
+      "samples": [
+        {
+          "title": "Tesla stock suffers second-worst annual decline of all time - Yahoo Finance",
+          "score": -1
+        },
+        {
+          "title": "Tesla Is Expected to Snap a Two-Year Slump in Vehicle Sales - Bloomberg",
+          "score": -1
+        },
+        {
+          "title": "Tesla Finally Shows Optimus Gen 3: Soccer, Sofas, And Sorting Groceries - Forbes",
+          "score": 0
+        },
+        {
+          "title": "Rivian Is Betting on Technology Tesla Has Long Dismissed. Here's Why. - The Motley Fool",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "AMD",
+    "name": "超微",
+    "market": "us",
+    "binance": "",
+    "last_close": 466.3699951171875,
+    "predicted": 487.5439147949219,
+    "pct_change": 4.540154791136141,
+    "news": {
+      "count": 12,
+      "score": 0.333,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 - The Motley Fool",
+          "score": 1
+        },
+        {
+          "title": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 - Barron's",
+          "score": 1
+        },
+        {
+          "title": "AMD Stock Down Over 25% Below Its October High: What's Going On? - Benzinga",
+          "score": 1
+        },
+        {
+          "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Falls 1.4% - Here's What Happened - MarketBeat",
+          "score": -1
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "name": "比特幣",
+    "market": "crypto",
+    "binance": "BTCUSDT",
+    "last_close": 49344.37109375,
+    "predicted": 51171.0859375,
+    "pct_change": 3.701972085690182,
+    "news": {
+      "count": 12,
+      "score": 0.167,
+      "label": "偏多 🟢",
+      "samples": [
+        {
+          "title": "比特幣金庫公司Strive持幣一年暴增近6倍 2026年成長最快達四萬四千枚 - 蕃新聞",
+          "score": 1
+        },
+        {
+          "title": "【即時新聞】比特幣(BTC-USD)迎AI資安升級利多突破5.1萬美元，這3檔加密貨幣概念股齊揚！ - CMoney投資網誌",
+          "score": 1
+        },
+        {
+          "title": "Adam Back：警惕山寨幣項目借實驗性技術炒作「優於比特幣」敘事 - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "比特幣2026年深度回撤，多空陣營全年爆倉均超200億美元規模接近 - 鉅亨網",
+          "score": 0
+        }
+      ]
+    }
+  },
+  {
+    "ticker": "ETH-USD",
+    "name": "以太幣",
+    "market": "crypto",
+    "binance": "ETHUSDT",
+    "last_close": 1600.0400390625,
+    "predicted": 1592.1463623046875,
+    "pct_change": -0.4933424517574938,
+    "news": {
+      "count": 12,
+      "score": 0.083,
+      "label": "中性 ⚪",
+      "samples": [
+        {
+          "title": "金色早報丨美財政部發布GENIUS最終規則 以太坊團隊稱AI輔助密碼分析取得突破 - 鉅亨網",
+          "score": 1
+        },
+        {
+          "title": "從比特幣的路線之爭到以太坊提速，後量子遷移走到哪一步了？ - 鉅亨網",
+          "score": 0
+        },
+        {
+          "title": "以太幣開發圈再傳密碼學警訊 基金會研究員稱AI攻擊勝過標準演算法 - 蕃新聞",
+          "score": 0
+        },
+        {
+          "title": "以太坊淘汰 0x00 驗證者，31.7 萬枚 ETH 待搬家 - 動區動趨",
+          "score": 0
+        }
+      ]
+    }
+  }
+]
